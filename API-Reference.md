@@ -1,12 +1,12 @@
-# Passenger API version 1
+# API version 1
 
-**Temporary Note:** this is the official documentation about Passenger API v1 and it is still under writing mode.
+**Temporary Note:** this is the official documentation about the Gateway API version 1 and it is still under writing mode.
 
-Root URL for this API is /passenger/v1/ (version can be changed later, but now it's v1)
+Root URL for this API is /gateway/v1/ (version can be changed later, but now it's v1)
 
 ## Getting access
 
-This API follows OAuth2.0 to give controlled access for Installed and Web applications in behalf of cab offices. Read [OAuth2.0 Authentication](Oauth2.0-authentication) for details.
+This API follows OAuth2.0 to give controlled access for partnered dispatch systems on behalf of TripThru. Read [Authentication](Oauth2.0-authentication) for details.
 
 **Important!** To obtain an Authorization Code from the API do HTTP request with the following parameters:
 
@@ -14,9 +14,9 @@ Do request of GET method if you want login form to be returned; do POST request 
 
 <table>
   <tr><th>Parameter</th><th>Value/type</th></tr>
-  <tr><td>key</td><td>Fleet API key</td></tr>
+  <tr><td>key</td><td>Gateway API key</td></tr>
   <tr><td>response_type</td><td>"code"</td></tr>
-  <tr><td>client_id</td><td>the Client ID given by TDispatch support</td></tr>
+  <tr><td>client_id</td><td>the Client ID given by TripThru support</td></tr>
   <tr><td>redirect_uri</td><td>Optional URL for redirection</td></tr>
   <tr><td>scope</td><td>Empty</td></tr>
   <tr><td>response_format</td><td>Use "json" if you want to retrieve auth code as JSON and skip "Allow - Deny" screen. Omit otherwise</td></tr>
