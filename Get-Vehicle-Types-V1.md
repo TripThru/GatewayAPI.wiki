@@ -16,6 +16,8 @@ Returns list of available office's vehicle types. Can be called anonymously
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
  <tr><td>access_token</td><td>string</td><td>Required OAuth2.0 access token</td></tr>
+ <tr><td>location</td><td>object</td><td>Location object</td></tr>
+ <tr><td>location.lat</td><td>double</td><td>Location latitude</td></tr>
 </table>
 
 #### Request body
