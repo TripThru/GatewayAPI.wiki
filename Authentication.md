@@ -1,24 +1,24 @@
 # OAuth2.0 Authorization
 
-The OAuth2.0 implementation in TDispatch APIs is based on Google implementation, which documentation can be seen in [1], so, this document follows the same structure in that page and further details can be collected there as well.
+The OAuth2.0 implementation in TripThru's APIs is based on Google implementation, which documentation can be seen in [1], so, this document follows the same structure in that page and further details can be collected there as well.
 
 For an **example**, take a look at the bottom of this document.
 
-This documentation uses the TDispatch Passenger API version 1 (passenger/v1) as example. For implementation of other versions, you just follow the same standard replacing the version node “v1” for the version.
+This documentation uses the TripThru Gateway API version 1 (gateway/v1) as example. For implementation of other versions, you just follow the same standard replacing the version node “v1” for the version.
 
 ## Basic Steps
 
-**Temporary information:** at tests stage, we are using **api.tdispatch.org.uk** instead but in production it will be **api.tdispatch.com**.
+**Temporary information:** at tests stage, we are using **api.tripthru.com** instead but in production it will be **api.tripthru.com**.
 
 ### 1. Register Application
 
 An application must be manually registered in our system by our support team. For that, they will register the application Name and official E-mail and supply its Client ID and Client Secret keys.
 
-**Note:** Client ID is always something like “LLNgW9FfJP@tdispatch.com” (10 characters + @tdispatch.com)
+**Note:** Client ID is always something like “LLNgW9FfJP@tdispatch.com” (10 characters + @tripthru.com)
 
 ### 2. Obtain an Authorization Code from the API
 
-The flow follows OAuth2.0 standard implementation for Web and Installed Applications (this last is the ideal one for mobile and desktop applications), from the Auth URI: http://api.tdispatch.org.uk/passenger/oauth2/auth
+The flow follows OAuth2.0 standard implementation for Web and Installed Applications (this last is the ideal one for mobile and desktop applications), from the Auth URI: http://api.tripthru.com/gateway/oauth2/auth
 
 The way it works is sending a HTTP request by method GET with the following parameters:
 
@@ -26,7 +26,7 @@ The way it works is sending a HTTP request by method GET with the following para
   <tr><th>Parameter</th><th>Value/type</th></tr>
   <tr><td>key</td><td>API Key supplied by the Fleet</td></tr>
   <tr><td>response_type</td><td>"code"</td></tr>
-  <tr><td>client_id</td><td>the Client ID given by TDispatch support</td></tr>
+  <tr><td>client_id</td><td>the Client ID given by TripThru support</td></tr>
   <tr><td>redirect_uri</td><td>Optional URL for redirection</td></tr>
   <tr><td>scope</td><td>Empty</td></tr>
 </table>
@@ -52,7 +52,7 @@ The access token is given for each session, which expires after 15 days it was g
 
 The refresh token expires only when the user revokes access to the application, which means the system will never expire it after some time. That token is used by the application to request new access tokens every time the current one was expired, with no need to request a new user’s authorization.
 
-To request the tokens for the first time, send a POST request http://api.tdispatch.org.uk/passenger/oauth2/token with the following parameters:
+To request the tokens for the first time, send a POST request http://api.tripthru.com/gateway/oauth2/token with the following parameters:
 
 <table>
   <tr><th>Parameter</th><th>Value/type</th></tr>
