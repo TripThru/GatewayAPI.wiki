@@ -65,11 +65,7 @@ Can be called anonymously.
     "payment_method": "cash",
     "minutes_waited": 5,
     "allocated_hours": 3.5,
-    "car_type": "51fbd9d36e77c304c0fc4fea",
-    "extras": [
-        "5154a1256e77c322e4973765",
-        "51b682aa6e77c375af324bcd"
-    ]
+    "car_type": "51fbd9d36e77c304c0fc4fea"
 }
 ```
 
