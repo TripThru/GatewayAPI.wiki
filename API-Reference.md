@@ -23,20 +23,19 @@ Do request of GET method if you want login form to be returned; do POST request 
   <tr><td>grant_type</td><td>Use "anonymous" if you want to do anonymous call. Can be omitted. Default value is "user"</td></tr>
 </table>
 
-## Resource Types
+## Methods
 
-* [API Info](v1-ref-api-info)
-* [Bookings](v1-ref-bookings) (/bookings)
-* [Vehicle types](V1-ref-vehicle-types) (/vehicletypes)
-* [Extras](V1-ref-extras) (/extras)
-* [Regular Location](V1-ref-regular-location) (/locations)
-* [Regular Journeys](v1-ref-journey) (/journeys)
-* [Drivers](v1-ref-drivers) (/drivers)
-* [Account](V1-ref-account) (/accounts)
-* [Location search](V1-ref-location-search) (/locations)
-* [Fare calculation](V1-ref-fare-calculation) (/locations)
-* [Office time](v1-ref-Office-Time) (/fleet)
-* [Verify access token](v1-ref-Verify-Access-Token) (/fleet)
+* [Get fare quote](v1-ref-api-GetFareQuote)
+* [Get vehicle types](v1-ref-GetVehicleTypes)
+* [Get available fleets](V1-ref-GetAvailableFleets)
+* [Dispatch booking](V1-ref-DispatchBooking)
+* [Complete booking](V1-ref-CompleteBooking)
+* [Reject booking](V1-ref-RejectBooking)
+* [Cancel booking](V1-ref-CancelBooking)
+* [Update booking status](V1-ref-UpdateBookingStatus)
+* [Send booking SMS](V1-ref-SendBookingSMS)
+* [Send booking receipt](V1-ref-SendBookingReceipt)
+* [Verify access token](v1-ref-VerifyAccessToken)
 
 
 ## General definitions
