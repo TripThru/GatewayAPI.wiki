@@ -9,7 +9,7 @@
 
 ### POST /farequote
 
-Searches for locations and returns a list of them.
+Gets a fare quote.
 
 ### Visibility
 
