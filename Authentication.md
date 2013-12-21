@@ -14,7 +14,7 @@ This documentation uses the TripThru Gateway API version 1 (gateway/v1) as examp
 
 An application must be manually registered in our system by our support team. For that, they will register the application Name and official E-mail and supply its Client ID and Client Secret keys.
 
-**Note:** Client ID is always something like “LLNgW9FfJP@tdispatch.com” (10 characters + @tripthru.com)
+**Note:** Client ID is always something like “LLNgW9FfJP@tripthru.com” (10 characters + @tripthru.com)
 
 ### 2. Obtain an Authorization Code from the API
 
@@ -57,8 +57,8 @@ To request the tokens for the first time, send a POST request http://api.tripthr
 <table>
   <tr><th>Parameter</th><th>Value/type</th></tr>
   <tr><td>code</td><td>Authorization code</td></tr>
-  <tr><td>client_id</td><td>the Client ID given by TDispatch support</td></tr>
-  <tr><td>client_secret</td><td>the Client Secret given by TDispatch support</td></tr>
+  <tr><td>client_id</td><td>the Client ID given by TripThru support</td></tr>
+  <tr><td>client_secret</td><td>the Client Secret given by TripThru support</td></tr>
   <tr><td>redirect_uri</td><td>Optional URL for redirection</td></tr>
   <tr><td>grant_type</td><td>"authorization_code"</td></tr>
 </table>
@@ -80,12 +80,12 @@ Both “refresh_token” and “access_token” must be stored. Access Token wil
 
 The **token_type** "Bearer" defines this is a simply way for checking access_token by just informing it as a request parameter. The parameter **expires_in** counts how many seconds to expire that access_token.
 
-To request a new Access Token, send a POST request http://api.tdispatch.org.uk/passenger/oauth2/token (same as above) with the following parameters:
+To request a new Access Token, send a POST request http://api.tripthru.com/gateway/oauth2/token (same as above) with the following parameters:
 
 <table>
   <tr><th>Parameter</th><th>Value/type</th></tr>
   <tr><td>refresh_token</td><td>the given Refresh Token</td></tr>
-  <tr><td>client_id</td><td>the Client ID given by TDispatch support</td></tr>
+  <tr><td>client_id</td><td>the Client ID given by TripThru support</td></tr>
   <tr><td>client_secret</td><td>the Client Secret given by TDispatch support</td></tr>
   <tr><td>grant_type</td><td>"refresh_token"</td></tr>
 </table>
@@ -112,12 +112,12 @@ Every method sent via POST or PUT must send its parameters (if having) as a JSON
 
 ### 5. Revoke access
 
-You can revoke current **access token** (without losing the whole authorization) by calling a POST request to http://api.tdispatch.org.uk/passenger/oauth2/revoke with the following parameters:
+You can revoke current **access token** (without losing the whole authorization) by calling a POST request to http://api.tripthru/gateway/oauth2/revoke with the following parameters:
 
 <table>
   <tr><th>Parameter</th><th>Value/type</th></tr>
-  <tr><td>client_id</td><td>the Client ID given by TDispatch support</td></tr>
-  <tr><td>client_secret</td><td>the Client Secret given by TDispatch support</td></tr>
+  <tr><td>client_id</td><td>the Client ID given by TripThru support</td></tr>
+  <tr><td>client_secret</td><td>the Client Secret given by TripThru support</td></tr>
   <tr><td>grant_type</td><td>"access_token"</td></tr>
   <tr><td>refresh_token</td><td>Refresh token for checking</td></tr>
   <tr><td>access_token</td><td>Access token to revoke</td></tr>
@@ -129,12 +129,12 @@ A JSON data will be returned like below:
 {"status": "OK", "status_code": 200}
 ```
 
-To revoke the whole authorization, you can call a POST request to http://api.tdispatch.org.uk/passenger/oauth2/revoke with the following parameters:
+To revoke the whole authorization, you can call a POST request to http://api.tripthru.com/gateway/oauth2/revoke with the following parameters:
 
 <table>
   <tr><th>Parameter</th><th>Value/type</th></tr>
-  <tr><td>client_id</td><td>the Client ID given by TDispatch support</td></tr>
-  <tr><td>client_secret</td><td>the Client Secret given by TDispatch support</td></tr>
+  <tr><td>client_id</td><td>the Client ID given by TripThru support</td></tr>
+  <tr><td>client_secret</td><td>the Client Secret given by TripThru support</td></tr>
   <tr><td>grant_type</td><td>"refresh_token"</td></tr>
   <tr><td>refresh_token</td><td>Refresh token for checking</td></tr>
 </table>
