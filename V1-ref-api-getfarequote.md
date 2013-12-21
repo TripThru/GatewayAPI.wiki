@@ -2,12 +2,12 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>POST /farequoate</td><td>Gets a fare quote for travel.</td></tr>
+ <tr><td>get</td><td>POST /farequote</td><td>Gets a fare quote for travel.</td></tr>
 </table>
 
 ## Details
 
-### POST /locations/fare
+### POST /farequote
 
 Searches for locations and returns a list of them.
 
@@ -40,7 +40,6 @@ Can be called anonymously.
 <tr><td>car_type</td><td>string</td><td>Vehicle type pk</td></tr>
 <tr><td>minutes_waited</td><td>integer</td><td>The amount of minutes that the passenger waited</td></tr>
 <tr><td>allocated_hours</td><td>decimal</td><td>The amount of the hours that the driver was allocated</td></tr>
-<tr><td>extras[n]</td><td>object</td><td>A list of extra's object PKs (primary keys)</td></tr>
 
 </table>
 
