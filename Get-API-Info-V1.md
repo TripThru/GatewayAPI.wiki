@@ -33,7 +33,7 @@ It always returns a JSON object like below:
       "name" : "Limo Sys dispatch system"
     },
   "fleet" : {
-      "ID" : "dke1234"
+      "ID" : "dke1234",
       "name" : "New York Limo"
     },
   "session" : {
