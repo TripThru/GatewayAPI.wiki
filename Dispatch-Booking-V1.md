@@ -65,11 +65,13 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>status</td><td>"OK"</td><td></td></tr>
  <tr><td>status_code</td><td>200</td><td></td></tr>
+ <tr><td>booking_ID</td><td>string</td><td>A unique identifier to reference the booking</td></tr>
 </table>
 #### Response example
 
 ```json
-{"status": "OK",
+{
+ "status": "OK",
  "status_code": 200
 }
 ```
