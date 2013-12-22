@@ -22,6 +22,31 @@ Can be called anonymously.
  <tr><td>access_token</td><td>string</td><td>Required OAuth2.0 access token</td></tr>
 </table>
 
+#### Request body
+
+<table>
+<tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
+<tr><td>coverage</td><td>object</td><td>Filter -- coverage object (optional)</td></tr>
+<tr><td>coverage.lat</td><td>double</td><td>Coverage latitude</td></tr>
+<tr><td>coverage.lng</td><td>double</td><td>Coverage longitude</td></tr>
+<tr><td>coverage.radius</td><td>double</td><td>Coverage radius in km (optional)</td></tr>
+<tr><td>vehicle_type_ID</td><td>string</td><td>Filter -- Vehicle type identifier (optional)</td></tr>
+</tr>
+
+</table>
+
+#### Request body example
+
+```json
+{
+    "coverage": {
+        "lat": 52.12588,
+        "lng": 11.61150
+        "radius": 200.0
+    },
+    "vehicle_type_ID": "51fbd9d36e77c304c0fc4fea"
+}
+
 #### Response
 
 If successful, this method returns a response body with the following structure:
@@ -29,18 +54,27 @@ If successful, this method returns a response body with the following structure:
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
 `<tr><td>count</td><td>integer</td><td>The number of fleets in the list</td></tr>
- <tr><td>fleets</td><td>list</td><td>Quote objects list</td></tr>
- <tr><td>fleets[n]</td><td>object</td><td>Quote objects</td></tr>
+ <tr><td>fleets</td><td>list</td><td>Fleet objects list</td></tr>
+ <tr><td>fleets[n]</td><td>object</td><td>Fleet objects</td></tr>
  <tr><td>fleets[n].fleet_ID</td><td>string</td><td>Fleet unique identifier</td></tr>
  <tr><td>fleets[n].fleet_name</td><td>string</td><td>Fleet name</td></tr>
- <tr><td>fleets[n].vehicle_type_ID</td><td>string</td><td>Vehicle type identifier</td></tr>
+`<tr><td>fleets[n].coverage_count</td><td>integer</td><td>Number of coverage areas for this fleet</td></tr>
+ <tr><td>fleets[n].coverage</td><td>list</td><td>Overage objects list</td></tr>
+ <tr><td>fleets[n].coverage[n]</td><td>object</td><td>Coverage objects</td></tr>
+ <tr><td>fleets[n].coverage[n].lat</td><td>double</td><td>Coverage latitude</td></tr>
+ <tr><td>fleets[n].coverage[n].lng</td><td>double</td><td>Coverage longitude</td></tr>
+ <tr><td>fleets[n].coverage[n].radius</td><td>double</td><td>Coverage radius in km (optional)</td></tr>
+`<tr><td>fleets[n].vehicle_type_count</td><td>integer</td><td>Number of vehicle types for this fleet</td></tr>
+ <tr><td>fleets[n].vehicle_types</td><td>list</td><td>Vehicle type objects list</td></tr>
+ <tr><td>fleets[n].vehicle_types[n]</td><td>object</td><td>vehicle_types objects</td></tr>
+ <tr><td>fleets[n].vehicle_type_ID[n]</td><td>string</td><td>Vehicle type identifier</td></tr>
 </table>
 
 #### Response example
 
 ```json
 {
-    "quotes": [{
+    "fleets": [{
         "fleet_ID": "11lk34",
         "fleet_name": "Yellow Cab",
         "vehicle_type_ID": "3lkgrigkl",
