@@ -2,14 +2,14 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>POST /farequote</td><td>Gets a fare quote for travel.</td></tr>
+ <tr><td>get</td><td>POST /quote</td><td>Gets a quote for travel.</td></tr>
 </table>
 
 ## Details
 
-### POST /farequote
+### POST /quote
 
-Gets a fare quote.
+Gets a quote.
 
 ### Visibility
 
@@ -77,15 +77,10 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>status</td><td>"OK"</td><td></td></tr>
  <tr><td>status_code</td><td>200</td><td></td></tr>
- <tr><td>formatted_total_cost</td><td>string</td><td>String containing formatted total cost</td></tr>
- <tr><td>distance</td><td>object</td><td>Distance object</td></tr>
- <tr><td>distance.miles</td><td>float</td><td>Distance in miles</td></tr>
- <tr><td>distance.km</td><td>float</td><td>Distance in kilometers</td></tr>
- <tr><td>duration</td><td>object</td><td>Duration object</td></tr>
- <tr><td>duration.raw_duration</td><td>int</td><td>Duration in seconds</td></tr>
- <tr><td>duration.hours</td><td>int</td><td>Number of hours in duration</td></tr>
- <tr><td>duration.minutes</td><td>int</td><td>Number of minutes in duration</td></tr>
- <tr><td>time_to_wait</td><td>int</td><td>Estimated time in seconds left till cab coming</td></tr>
+ <tr><td>price</td><td>string</td><td>String containing formatted total price</td></tr>
+ <tr><td>distance</td><td>object</td><td>Distance in km</td></tr>
+ <tr><td>duration</td><td>int</td><td>Duration in seconds</td></tr>
+ <tr><td>ETA</td><td>int</td><td>Estimated time of arrival in seconds</td></tr>
 </table>
 
 #### Response example
