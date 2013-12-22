@@ -34,7 +34,6 @@ Dispatches a booking to a fleet.
  <tr><td>passengers</td><td>integer</td><td>Amount of persons going to be in the car</td></tr>
  <tr><td>payment_method</td><td>string</td><td>Payment method. Can be "cash", "account" or "credit-card"</td></tr>
  <tr><td>pre_paid</td><td>boolean</td><td>Sets the booking was pre paid via account or credit</td></tr>
- <tr><td>status</td><td>string</td><td>Booking status.<br/>For creation, only "draft" and "incoming" are accepted.</br>For update, this field is not updated, because it requires specific method for each status.</td></tr>
  <tr><td>quoted_price</td><td>string</td><td>Quoted price</td></tr>
 </table>
 
