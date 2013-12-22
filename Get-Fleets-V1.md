@@ -2,12 +2,12 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>POST /fleets</td><td>Gets a list of all fleets and their coverage area</td></tr>
+ <tr><td>get</td><td>GET /fleets</td><td>Gets a list of all fleets and their coverage area</td></tr>
 </table>
 
 ## Details
 
-### POST /fleets
+### GET /fleets
 
 Gets a list of all fleets.
 
