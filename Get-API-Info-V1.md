@@ -26,7 +26,7 @@ Response example
 It always returns a JSON object like below:
 
 ```json
-{ "api" : "fleet",
+{ "api" : "gateway",
   "application" : {
       "client_id" : "w3bW7HyMjz",
       "email" : "support@newyork_limo.com",
