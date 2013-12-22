@@ -2,14 +2,14 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>POST /quote</td><td>Gets a quote for travel.</td></tr>
+ <tr><td>get</td><td>GET /bookings/quote</td><td>Gets a list of quotes for travel.</td></tr>
 </table>
 
 ## Details
 
-### POST /quote
+### GET /bookings/quotes
 
-Gets a quote (price, ETA, vehicle types, etc.)   This method is always called before dispatch.  It determines availability, price, and many other things.
+Gets a list of quotes (price, ETA, vehicle types, etc.)   This method is always called before dispatch.  It determines availability, price, and many other things.
 
 ### Visibility
 
