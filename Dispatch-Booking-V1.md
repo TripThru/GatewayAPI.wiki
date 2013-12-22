@@ -19,18 +19,23 @@ Dispatches a booking to a fleet.
  <tr><td>passenger_email</td><td>string</td><td>Passenger email (optional)</td></tr>
  <tr><td>pickup_time</td><td>timestamp</td><td>Pickup time</td></tr>
  <tr><td>return_time</td><td>timestamp</td><td>Return time (optional)</td></tr>
- <tr><td>pickup_location</td><td>object</td><td>Pickup location object</td></tr>
- <tr><td>pickup_location.latitude</td><td>object</td><td>Pickup location latitude</td></tr>
- <tr><td>pickup_location.longitude</td><td>object</td><td>Pickup location longitude</td></tr>
- <tr><td>way_points</td><td>list</td><td>List including objects in the same format as **pickup_location**. Way points are the same as "Vias"</td></tr>
- <tr><td>dropoff_location</td><td>string</td><td>Booking's dropoff location in the same format as **pickup_location**</td></tr>
+<tr><td>pickup_location</td><td>object</td><td>Pickup location object</td></tr>
+<tr><td>pickup_location.lat</td><td>double</td><td>Pickup location latitude</td></tr>
+<tr><td>pickup_location.lng</td><td>double</td><td>Pickup location longitude</td></tr>
+<tr><td>dropoff_location</td><td>object</td><td>Dropoff location object</td></tr>
+<tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude</td></tr>
+<tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude</td></tr>
+<tr><td>waypoints</td><td>list</td><td>List of waypoints in order they should be visited, first one with 0 index</td></tr>
+<tr><td>waypoints[n]</td><td>object</td><td>Waypoint object; has same format as pickup_location and dropoff_location</td></tr>
+<tr><td>payment_method</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
+<tr><td>vehicle_type_ID</td><td>string</td><td>Vehicle type identifier</td></tr>
  <tr><td>extra_instructions</td><td>string</td><td>Passenger's extra instructions</td></tr>
  <tr><td>luggage</td><td>integer</td><td>Amount of luggage going to be in the car</td></tr>
  <tr><td>passengers</td><td>integer</td><td>Amount of persons going to be in the car</td></tr>
  <tr><td>payment_method</td><td>string</td><td>Payment method. Can be "cash", "account" or "credit-card"</td></tr>
  <tr><td>pre_paid</td><td>boolean</td><td>Sets the booking was pre paid via account or credit</td></tr>
  <tr><td>status</td><td>string</td><td>Booking status.<br/>For creation, only "draft" and "incoming" are accepted.</br>For update, this field is not updated, because it requires specific method for each status.</td></tr>
- <tr><td>price_rule</td><td>string</td><td>Price rule PK identifier. If empty, the default one assumes.</td></tr>
+ <tr><td>quoted_price</td><td>string</td><td>Quoted price</td></tr>
 </table>
 
 #### Request body example
