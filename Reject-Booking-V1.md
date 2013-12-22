@@ -1,6 +1,6 @@
 ### POST /bookings/{bookingID}/reject
 
-Sets a booking travel as finished
+Rejects the booking.  Called when driver rejects.
 
 #### Parameters
 
