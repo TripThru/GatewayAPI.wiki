@@ -35,7 +35,7 @@ Can be called anonymously.
 <tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude</td></tr>
 <tr><td>waypoints</td><td>list</td><td>List of waypoints in order they should be visited, first one with 0 index</td></tr>
 <tr><td>waypoints[n]</td><td>object</td><td>Waypoint object; has same format as pickup_location and dropoff_location</td></tr>
-<tr><td>pickup_time</td><td>timestamp</td><td>Time informed for pickup. Follows ISO standard "%Y-%m-%dT%H:%M:%S"</td></tr>
+<tr><td>pickup_time</td><td>timestamp</td><td>GMT time of the pickup. Follows ISO standard "%Y-%m-%dT%H:%M:%S"</td></tr>
 <tr><td>payment_method</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
 <tr><td>vehicle_type_ID</td><td>string</td><td>Vehicle type identifier</td></tr>
 </tr>
