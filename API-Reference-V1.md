@@ -40,17 +40,12 @@ Do request of GET method if you want login form to be returned; do POST request 
 
 ### Timestamps
 
-Timestamps follow ISO RFC 3339 [1] standard to format date/time values, informing the timezone's DST according to section 4.2 [2], like below:
-
-    2012-11-08T15:56:46-02:00
-
-Where **-02:00** means the DST (time difference) to UTC time. Usually the DST follows Cab Office timezone definition.
-
-On posted data, the API also supports DST "Z" as meaning UTC time, like below:
+Timestamps follow ISO RFC 3339 [1] standard DST "Z" (UTC time) to format date/time values, like below:
 
     2012-11-08T15:56:46Z
 
 In case the "Z" is missing, it will consider also UTC time.
+    2012-11-08T15:56:46Z
 
 ## References
 
