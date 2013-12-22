@@ -2,7 +2,7 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>GET /fleets</td><td>Gets a list of all fleets and their coverage area</td></tr>
+ <tr><td>get</td><td>GET /fleets</td><td>Gets a list of all fleets that TripThru is partnered with, and their coverage areas</td></tr>
 </table>
 
 ## Details
