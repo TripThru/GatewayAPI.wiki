@@ -46,7 +46,7 @@ Can be called anonymously.
     },
     "vehicle_type_ID": "51fbd9d36e77c304c0fc4fea"
 }
-
+```
 #### Response
 
 If successful, this method returns a response body with the following structure:
