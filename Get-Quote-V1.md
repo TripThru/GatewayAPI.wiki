@@ -77,6 +77,8 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>status</td><td>"OK"</td><td></td></tr>
  <tr><td>status_code</td><td>200</td><td></td></tr>
+ <tr><td>fleetID</td><td>string</td><td>Fleet identifier</td></tr>
+ <tr><td>vehicletypeID</td><td>string</td><td>Vehicle type identifier</td></tr>
  <tr><td>price</td><td>string</td><td>String containing formatted total price</td></tr>
  <tr><td>distance</td><td>object</td><td>Distance in km</td></tr>
  <tr><td>duration</td><td>int</td><td>Duration in seconds</td></tr>
@@ -87,18 +89,11 @@ If successful, this method returns a response body with the following structure:
 
 ```json
 {
-    "fare": {
-        "duration": {
-            "hours": 3,
-            "raw_duration": 6959,
-            "minutes": 0
-        },
-        "distance": {
-            "miles": "98.5",
-            "km": 158.588
-        },
-        "formatted_total_cost": "£ 160.65",
-        "time_to_wait": 600
+    "quote": {
+        "duration": 6959,
+        "distance": 158.588,
+        "price": "£ 160.65",
+        "ETA": 600
     },
     "status_code": 200,
     "status": "OK"
