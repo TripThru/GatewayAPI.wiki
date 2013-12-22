@@ -30,9 +30,9 @@ Do request of GET method if you want login form to be returned; do POST request 
 * [Dispatch booking](Dispatch Booking V1)
 * [Get booking status](Get Booking Status V1)
 * [Update booking status](Update Booking Status V1)
-* [Send booking SMS](V1-ref-SendBookingSMS)
-* [Send booking receipt](V1-ref-SendBookingReceipt)
-* [Verify access token](v1-ref-VerifyAccessToken)
+* [Send booking SMS](Send Booking SMS V1)
+* [Send booking receipt](Send Booking Receipt V1)
+* [Verify access token](Verify Access Token V1)
 
 
 ## General definitions
