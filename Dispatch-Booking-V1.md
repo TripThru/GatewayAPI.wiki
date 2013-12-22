@@ -13,20 +13,15 @@ Dispatches a booking to a fleet.
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>passenger</td><td>string</td><td>Passenger's PK identifier</td></tr>
- <tr><td>customer_name</td><td>string</td><td>If different of passenger's name, informs the customer name. If empty, passenger's name assumes</td></tr>
- <tr><td>customer_phone</td><td>string</td><td>If different of passenger's phone, informs the customer phone. If empty, passenger's phone assumes</td></tr>
- <tr><td>customer_email</td><td>string</td><td>If different of passenger's e-mail, informs the customer e-mail. If empty, passenger's e-mail assumes</td></tr>
- <tr><td>distance</td><td>integer</td><td>Travel distance in meters</td></tr>
- <tr><td>duration</td><td>integer</td><td>Travel duration in seconds</td></tr>
- <tr><td>pickup_time</td><td>timestamp</td><td>Timestamp for pickup time</td></tr>
- <tr><td>return_time</td><td>timestamp</td><td>Optional timestamp for returning booking pickup time</td></tr>
+ <tr><td>passenger_ID</td><td>string</td><td>Passenger's unique identifier</td></tr>
+ <tr><td>passenger_name</td><td>string</td><td>Passenger name (optional)</td></tr>
+ <tr><td>passenger_phone</td><td>string</td><td>Passenger phone (optional)</td></tr>
+ <tr><td>passenger_email</td><td>string</td><td>Passenger email (optional)</td></tr>
+ <tr><td>pickup_time</td><td>timestamp</td><td>Pickup time</td></tr>
+ <tr><td>return_time</td><td>timestamp</td><td>Return time (optional)</td></tr>
  <tr><td>pickup_location</td><td>object</td><td>Pickup location object</td></tr>
- <tr><td>pickup_location.address</td><td>object</td><td>Pickup location address</td></tr>
- <tr><td>pickup_location.postcode</td><td>object</td><td>Pickup location postcode</td></tr>
- <tr><td>pickup_location.location</td><td>object</td><td>Pickup location coordinates object</td></tr>
- <tr><td>pickup_location.location.latitude</td><td>object</td><td>Pickup location latitude</td></tr>
- <tr><td>pickup_location.location.longitude</td><td>object</td><td>Pickup location longitude</td></tr>
+ <tr><td>pickup_location.latitude</td><td>object</td><td>Pickup location latitude</td></tr>
+ <tr><td>pickup_location.longitude</td><td>object</td><td>Pickup location longitude</td></tr>
  <tr><td>way_points</td><td>list</td><td>List including objects in the same format as **pickup_location**. Way points are the same as "Vias"</td></tr>
  <tr><td>dropoff_location</td><td>string</td><td>Booking's dropoff location in the same format as **pickup_location**</td></tr>
  <tr><td>extra_instructions</td><td>string</td><td>Passenger's extra instructions</td></tr>
