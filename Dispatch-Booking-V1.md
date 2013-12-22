@@ -42,22 +42,19 @@ Dispatches a booking to a fleet.
 
 ```json
 {"passenger": "50a738966e77c308c60048bf",
- "customer_name": "Pablo Picasso"
- "customer_phone": "+49123470416",
- "customer_email": "pablo@tdispatch.com",
+ "passenger_name": "Pablo Picasso"
+ "passenger_phone": "+49123470416",
+ "passenger_email": "pablo@tdispatch.com",
  "pickup_time": "2013-05-07T10:30:00-02:00",
  "return_time": "2013-05-09T10:30:00-02:00",
- "duration": 900,
- "distance": 2500,
- "pickup_location": {"postcode": "13357", "location": {"lat": 52.552037, "lng": 13.387291}, "address": "Gr\u00fcntaler strasse 11"},
- "way_points": [{"postcode": "13355", "location": {"lat": 52.542381, "lng": 13.392463}, "address": "Voltastra\u00dfe 100"}],
- "dropoff_location": {"postcode": "10115", "location": {"lat": 52.53673, "lng": 13.379416}, "address": "W\u00f6hlertstra\u00dfe 10"},
+ "pickup_location": {"lat": 52.552037, "lng": 13.387291},
+ "way_points": [{"lat": 52.542381, "lng": 13.392463}],
+ "dropoff_location": {"lat": 52.53673, "lng": 13.379416},
  "luggage": 5,
  "passengers": 3,
  "extra_instructions": "The three guys in blue.",
  "payment_method": "cash",
- "pre_paid": false,
- "status": "incoming",
+ "pre_paid": false
  }
 ```
 
