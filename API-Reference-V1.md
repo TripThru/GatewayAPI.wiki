@@ -25,6 +25,7 @@ Do request of GET method if you want login form to be returned; do POST request 
 
 ## Methods
 
+* [Get fleets](Get Fleets V1)
 * [Get quote](Get Quote V1)
 * [Dispatch booking](Dispatch Booking V1)
 * [Get booking status](Get Booking Status V1)
