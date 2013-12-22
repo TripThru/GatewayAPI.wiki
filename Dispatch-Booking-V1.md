@@ -62,35 +62,15 @@ Dispatches a booking to a fleet.
 
 If successful, this method returns a response body with the following structure:
 
-Same as in **GET /bookings/{bookingId}**
-
+<table>
+ <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
+ <tr><td>status</td><td>"OK"</td><td></td></tr>
+ <tr><td>status_code</td><td>200</td><td></td></tr>
+</table>
 #### Response example
 
 ```json
 {"status": "OK",
- "status_code": 200,
- "booking": {
-   "payment_method": "cash",
-   "payment_status": "",
-   "dropoff_location": {"postcode": "10115", "location": {"lat": "52.53673", "lng": "13.379416"}, "address": "W\u00f6hlertstra\u00dfe 10 10115"},
-   "cost": {"currency": "GBP", "value": 5.0},
-   "duration": {"seconds": 900, "minutes": 15.0},
-   "pickup_location": {"postcode": "13357", "location": {"lat": "52.552037", "lng": "13.387291"}, "address": "Gr\u00fcntaler strasse 11 13357"},
-   "customer_name": "Pablo Picasso",
-   "pickup_dst": 0,
-   "total_cost": {"currency": "GBP", "value": 5.0},
-   "flight_number": "",
-   "pk": "50f957bab6c121159b000029",
-   "status": "incoming",
-   "customer_phone": "+49123470416",
-   "prepaid": false,
-   "passengers": 3,
-   "pickup_time": "2013-05-07T12:30:00+00:00",
-   "key": "11004d",
-   "extra_instructions": "The three guys in blue.",
-   "distance": {"miles": 1.6, "km": 2.5},
-   "price_correction": null,
-   "luggage": 5,
-   "way_points": [{"postcode": "13355", "location": {"lat": "52.542381", "lng": "13.392463"}, "address": "Voltastra\u00dfe 100 13355"}]}
- }
+ "status_code": 200
+}
 ```
