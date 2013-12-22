@@ -77,24 +77,31 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>status</td><td>"OK"</td><td></td></tr>
  <tr><td>status_code</td><td>200</td><td></td></tr>
- <tr><td>fleetID</td><td>string</td><td>Fleet identifier</td></tr>
- <tr><td>vehicletypeID</td><td>string</td><td>Vehicle type identifier</td></tr>
- <tr><td>price</td><td>string</td><td>String containing formatted total price</td></tr>
- <tr><td>distance</td><td>object</td><td>Distance in km</td></tr>
- <tr><td>duration</td><td>int</td><td>Duration in seconds</td></tr>
- <tr><td>ETA</td><td>int</td><td>Estimated time of arrival in seconds</td></tr>
+`<tr><td>count</td><td>integer</td><td>The number of quotes in the list</td></tr>
+ <tr><td>quotes</td><td>list</td><td>Quote objects list</td></tr>
+ <tr><td>quotes[n]</td><td>object</td><td>Quote objects</td></tr>
+ <tr><td>quotes[n].fleetID</td><td>string</td><td>Fleet unique identifier</td></tr>
+ <tr><td>quotes[n].fleetName</td><td>string</td><td>Fleet name</td></tr>
+ <tr><td>quotes[n].vehicletypeID</td><td>string</td><td>Vehicle type identifier</td></tr>
+ <tr><td>quotes[n].price</td><td>string</td><td>String containing formatted total price</td></tr>
+ <tr><td>quotes[n].distance</td><td>object</td><td>Distance in km</td></tr>
+ <tr><td>quotes[n].duration</td><td>int</td><td>Duration in seconds</td></tr>
+ <tr><td>quotes[n].ETA</td><td>int</td><td>Estimated time of arrival in seconds</td></tr>
 </table>
 
 #### Response example
 
 ```json
 {
-    "quote": {
+    "quotes": [{
+        "fleetID": "11lk34",
+        "fleetName": "Yellow Cab",
+        "vehicletypeID": "3lkgrigkl",
         "duration": 6959,
         "distance": 158.588,
         "price": "£ 160.65",
         "ETA": 600
-    },
+    }]
     "status_code": 200,
     "status": "OK"
 }
