@@ -32,6 +32,7 @@ Do request of GET method if you want login form to be returned; do POST request 
 * [Update booking status](Update Booking Status V1)
 * [Send booking SMS](Send Booking SMS V1)
 * [Send booking receipt](Send Booking Receipt V1)
+* [Get API Info](Get API Info V1)
 * [Verify access token](Verify Access Token V1)
 
 
