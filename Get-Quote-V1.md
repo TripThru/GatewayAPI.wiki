@@ -9,7 +9,7 @@
 
 ### POST /quote
 
-Gets a quote.
+Gets a quote (price, ETA, vehicle types, etc.)   This method is always called before dispatch.  It determines availability, price, and many other things.
 
 ### Visibility
 
