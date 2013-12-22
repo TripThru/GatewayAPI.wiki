@@ -2,14 +2,14 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>list</td><td>GET /drivers/available</td><td>Returns a list with the available drivers for get jobs dispatched soon.</td></tr>
+ <tr><td>list</td><td>GET /fleets/available</td><td>Returns a list of available fleets.</td></tr>
 </table>
 
 ## Details
 
-### GET /drivers/available
+### GET /fleets/available
 
-Returns a list with the available drivers for get jobs dispatched soon.
+Returns a list with the available fleets.
 
 #### Parameters
 
@@ -17,15 +17,6 @@ Returns a list with the available drivers for get jobs dispatched soon.
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
  <tr><td>access_token</td><td>string</td><td>Required OAuth2.0 access token</td></tr>
  <tr><td>dispatch_time</td><td>timestamp</td><td>Time to dispatch a booking</td></tr>
- <tr><td>status</td><td>string</td><td>Informs a list of driver status to filter by, separated by comma:
-<ul>
- <li>sms</li>
- <li>out</li>
- <li>drop</li>
- <li>available</li>
- <li>on-a-break</li>
- <li>end-of-shift</li>
-</ul>
 </td></tr>
 </table>
 
@@ -41,18 +32,18 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>status</td><td>"OK"</td><td></td></tr>
  <tr><td>status_code</td><td>200</td><td></td></tr>
- <tr><td>count</td><td>integer</td><td>The amount of drivers in the list</td></tr>
- <tr><td>drivers</td><td>list</td><td>Drivers objects list</td></tr>
- <tr><td>drivers[n]</td><td>object</td><td>Location information objects</td></tr>
- <tr><td>drivers[n].pk</td><td>string</td><td>Driver PK unique identifier</td></tr>
- <tr><td>drivers[n].name</td><td>string</td><td>Driver's name</td></tr>
- <tr><td>drivers[n].location</td><td>object</td><td>Driver's current geographic location</td></tr>
- <tr><td>drivers[n].location.lat</td><td>float</td><td>Geographic latitude</td></tr>
- <tr><td>drivers[n].location.lng</td><td>float</td><td>Geographic longitude</td></tr>
- <tr><td>drivers[n].active_vehicle</td><td>object</td><td>Driver's current vehicle details</td></tr>
- <tr><td>drivers[n].active_vehicle.pk</td><td>string</td><td>Vehicle PK unique identifier</td></tr>
- <tr><td>drivers[n].active_vehicle.car_type</td><td>string</td><td>Vehicle type</td></tr>
- <tr><td>drivers[n].active_vehicle.passengers</td><td>integer</td><td>Passengers capacity in the vehicle</td></tr>
+ <tr><td>count</td><td>integer</td><td>The amount of fleets in the list</td></tr>
+ <tr><td>fleets</td><td>list</td><td>Fleets objects list</td></tr>
+ <tr><td>fleets[n]</td><td>object</td><td>Location information objects</td></tr>
+ <tr><td>fleets[n].pk</td><td>string</td><td>Fleet PK unique identifier</td></tr>
+ <tr><td>fleets[n].name</td><td>string</td><td>Fleets's name</td></tr>
+ <tr><td>fleets[n].location</td><td>object</td><td>Driver's current geographic location</td></tr>
+ <tr><td>fleets[n].location.lat</td><td>float</td><td>Geographic latitude</td></tr>
+ <tr><td>fleets[n].location.lng</td><td>float</td><td>Geographic longitude</td></tr>
+ <tr><td>fleets[n].active_vehicle</td><td>object</td><td>Driver's current vehicle details</td></tr>
+ <tr><td>fleets[n].active_vehicle.pk</td><td>string</td><td>Vehicle PK unique identifier</td></tr>
+ <tr><td>fleets[n].active_vehicle.car_type</td><td>string</td><td>Vehicle type</td></tr>
+ <tr><td>fleets[n].active_vehicle.passengers</td><td>integer</td><td>Passengers capacity in the vehicle</td></tr>
  <tr><td>drivers[n].active_vehicle.luggage</td><td>integer</td><td>Luggage capacity in the vehicle</td></tr>
  <tr><td>drivers[n].active_vehicle.display</td><td>string</td><td>Vehicle label to display</td></tr>
  <tr><td>drivers[n].last_location_update</td><td>timestamp</td><td>The last time the driver's geographic was updated</td></tr>
