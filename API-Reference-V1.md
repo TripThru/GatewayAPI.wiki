@@ -27,10 +27,10 @@ Do request of GET method if you want login form to be returned; do POST request 
 
 * [Get quote](Get Quote V1)
 * [Dispatch booking](Dispatch Booking V1)
+* [Track booking](Track booking V1)
 * [Complete booking](Complete Booking V1)
 * [Reject booking](Reject Booking V1)
 * [Cancel booking](Cancel Booking V1)
-* [Track booking](Track booking V1)
 * [Send booking SMS](V1-ref-SendBookingSMS)
 * [Send booking receipt](V1-ref-SendBookingReceipt)
 * [Verify access token](v1-ref-VerifyAccessToken)
