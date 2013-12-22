@@ -13,14 +13,22 @@ Updates the booking status information
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>substatus_type</td><td>string</td><td>Required. Must be "is_on_way_to_job", "is_arrived_waiting" or "is_passenger_on_board"</td></tr>
- <tr><td>value</td><td>boolean</td><td>Required. Sets the value value (true or false) for that substatus</td></tr>
+ <tr><td>status</td><td>string</td><td>
+<ul>
+ <li>confirmed</li>
+ <li>completed</li>
+ <li>rejected</li>
+ <li>enroute</li>
+ <li>pickedup</li>
+ <li>droppedoff</li>
+ <li>cancelled</li>
+</ul>
 </table>
 
 #### Request body example
 
 ```json
-{"substatus_type": "is_on_way_to_job", "value":true}
+{"status": "enroute"}
 ```
 
 #### Response
