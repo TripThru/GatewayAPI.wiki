@@ -17,13 +17,13 @@ Sends the booking receipt to the passenger e-mail address
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>e_mail</td><td>string</td><td>Optional. Informs the e-mail destination for sending the receipt PDF file</td></tr>
+ <tr><td>e_mail</td><td>string</td><td>Informs the e-mail destination for sending the receipt PDF file</td></tr>
 </table>
 
 #### Request body example
 
 ```json
-{"e_mail": "kelly_wong@amazon.com"}
+{"e_mail": "receipts@newyork_limo.com"}
 ```
 
 #### Response
