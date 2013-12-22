@@ -1,10 +1,8 @@
 #### Pre constraints
 
-* Booking status must be **"incoming"**
+* Booking status must be **"pickedup"**
 
 ### POST /bookings/{bookingID}/complete
-
-**STILL UNDER DEVELOPMENT**
 
 Sets a booking travel as finished
 
