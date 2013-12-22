@@ -1,5 +1,5 @@
 Welcome to the GatewayAPI wiki!
 
 * [Authentication](wiki/Authentication V1)
-* [API Reference] (API Reference V1)
-* [Message codes] (Message Codes V1)
+* [API Reference] (wiki/API Reference V1)
+* [Message codes] (wiki/Message Codes V1)
