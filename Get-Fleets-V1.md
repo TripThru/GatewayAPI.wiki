@@ -9,7 +9,7 @@
 
 ### GET /fleets
 
-Gets a list of all fleets that meet the filter criteria. If there is no filter defined, then it returns all fleet that are partnered with TripThru.
+Gets a list of all fleets that meet the filter criteria. If there is no filter defined, then it returns all fleet that are partnered with TripThru.   TripThru will use this method to populate its coverage map.
 
 ### Visibility
 
