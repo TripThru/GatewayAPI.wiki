@@ -6,7 +6,7 @@ Root URL for this API is /gateway/v1/ (version can be changed later, but now it'
 
 ## Getting access
 
-This API follows OAuth2.0 to give controlled access for partnered dispatch systems on behalf of TripThru. Read [Authentication](Oauth2.0-authentication) for details.
+This API follows OAuth2.0 to give controlled access for partnered dispatch systems on behalf of TripThru. Read [Authentication](Authentication V1) for details.
 
 **Important!** To obtain an Authorization Code from the API do HTTP request with the following parameters:
 
