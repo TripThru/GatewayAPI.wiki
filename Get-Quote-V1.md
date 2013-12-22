@@ -38,8 +38,7 @@ Can be called anonymously.
 <tr><td>pickup_time</td><td>timestamp</td><td>Time informed for pickup. Follows ISO standard "%Y-%m-%dT%H:%M:%S"</td></tr>
 <tr><td>payment_method</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
 <tr><td>car_type</td><td>string</td><td>Vehicle type pk</td></tr>
-<tr><td>minutes_waited</td><td>integer</td><td>The amount of minutes that the passenger waited</td></tr>
-<tr><td>allocated_hours</td><td>decimal</td><td>The amount of the hours that the driver was allocated</td></tr>
+</tr>
 
 </table>
 
