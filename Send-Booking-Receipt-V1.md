@@ -1,10 +1,8 @@
 #### Pre constraints
 
-* Booking status must be **"incoming"**, **"dispatched"** or **"active"**
+* Booking status must be **"dispatched"**
 
 ### POST /bookings/{bookingID}/send-receipt
-
-**STILL UNDER DEVELOPMENT**
 
 Sends the booking receipt to the passenger e-mail address
 
@@ -25,7 +23,7 @@ Sends the booking receipt to the passenger e-mail address
 #### Request body example
 
 ```json
-{"e_mail": "joseph@drivers.de"}
+{"e_mail": "kelly_wong@amazon.com"}
 ```
 
 #### Response
