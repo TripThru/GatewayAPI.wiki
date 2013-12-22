@@ -41,7 +41,7 @@ Can be called anonymously.
 {
     "coverage": {
         "lat": 52.12588,
-        "lng": 11.61150
+        "lng": 11.61150,
         "radius": 200.0
     },
     "vehicle_type_ID": "51fbd9d36e77c304c0fc4fea"
