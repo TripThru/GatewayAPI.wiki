@@ -1,7 +1,6 @@
+### POST /bookings/dispatch
 
-### POST /bookings/
-
-Creates a new Booking in Draft or Incoming status.
+Dispatches a booking to a fleet.
 
 #### Parameters
 
