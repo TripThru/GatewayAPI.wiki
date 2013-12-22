@@ -37,7 +37,7 @@ Can be called anonymously.
 <tr><td>waypoints[n]</td><td>object</td><td>Waypoint object; has same format as pickup_location and dropoff_location</td></tr>
 <tr><td>pickup_time</td><td>timestamp</td><td>Time informed for pickup. Follows ISO standard "%Y-%m-%dT%H:%M:%S"</td></tr>
 <tr><td>payment_method</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
-<tr><td>car_type</td><td>string</td><td>Vehicle type pk</td></tr>
+<tr><td>vehicle_type_ID</td><td>string</td><td>Vehicle type identifier</td></tr>
 </tr>
 
 </table>
@@ -62,9 +62,7 @@ Can be called anonymously.
     ],
     "pickup_time": "2013-08-21T14:42:46Z",
     "payment_method": "cash",
-    "minutes_waited": 5,
-    "allocated_hours": 3.5,
-    "car_type": "51fbd9d36e77c304c0fc4fea"
+    "vehicle_type_ID": "51fbd9d36e77c304c0fc4fea"
 }
 ```
 
@@ -79,9 +77,9 @@ If successful, this method returns a response body with the following structure:
 `<tr><td>count</td><td>integer</td><td>The number of quotes in the list</td></tr>
  <tr><td>quotes</td><td>list</td><td>Quote objects list</td></tr>
  <tr><td>quotes[n]</td><td>object</td><td>Quote objects</td></tr>
- <tr><td>quotes[n].fleetID</td><td>string</td><td>Fleet unique identifier</td></tr>
- <tr><td>quotes[n].fleetName</td><td>string</td><td>Fleet name</td></tr>
- <tr><td>quotes[n].vehicletypeID</td><td>string</td><td>Vehicle type identifier</td></tr>
+ <tr><td>quotes[n].fleet_ID</td><td>string</td><td>Fleet unique identifier</td></tr>
+ <tr><td>quotes[n].fleet_name</td><td>string</td><td>Fleet name</td></tr>
+ <tr><td>quotes[n].vehicle_type_ID</td><td>string</td><td>Vehicle type identifier</td></tr>
  <tr><td>quotes[n].price</td><td>string</td><td>String containing formatted total price</td></tr>
  <tr><td>quotes[n].distance</td><td>object</td><td>Distance in km</td></tr>
  <tr><td>quotes[n].duration</td><td>int</td><td>Duration in seconds</td></tr>
@@ -93,9 +91,9 @@ If successful, this method returns a response body with the following structure:
 ```json
 {
     "quotes": [{
-        "fleetID": "11lk34",
-        "fleetName": "Yellow Cab",
-        "vehicletypeID": "3lkgrigkl",
+        "fleet_ID": "11lk34",
+        "fleet_name": "Yellow Cab",
+        "vehicle_type_ID": "3lkgrigkl",
         "duration": 6959,
         "distance": 158.588,
         "price": "£ 160.65",
