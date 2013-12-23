@@ -1,10 +1,10 @@
 #### Pre constraints
 
-* Booking status must be **"dispatched"**
+* Trip status must be **"dispatched"**
 
-### POST /bookings/{bookingID}/send-receipt
+### POST /trip/{tripID}/send-receipt
 
-Sends the booking receipt to the passenger e-mail address
+Sends the trip receipt to the passenger e-mail address
 
 #### Parameters
 
