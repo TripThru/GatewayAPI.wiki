@@ -1,7 +1,9 @@
 ### POST /webhook/callback
 
-Registers the WebHook callback uri.  
+Registers the WebHook callback URL.  
+We will append /gateway/v1/ to the registered callback URL.  For example.
 
+'http://api.tdispatch.com/tripthru'  would become 'http://api.tdispatch.com/tripthru/gateway/v1'
 #### Parameters
 
 <table>
@@ -13,24 +15,13 @@ Registers the WebHook callback uri.
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>sms_message</td><td>string</td><td>Optional. Message string to send to the passenger. Limited to 250 characters</td></tr>
- <tr><td>sms_index</td><td>integer</td><td>Optional. Can be informed instead of **sms_message** to send a standard generic message</td></tr>
-</table>
-
-Available generic messages:
-
-<table>
- <tr><th>sms_index</th><th>Message in english</th></tr>
- <tr><td>0</td><td>On my way now.</td></tr>
- <tr><td>1</td><td>Be there in 5 mins.</td></tr>
- <tr><td>2</td><td>Be there in 10 mins.</td></tr>
- <tr><td>3</td><td>I'm stuck in traffic. Be as quick as I can.</td></tr>
+ <tr><td>url</td><td>string</td><td>WebHook callback URL</td></tr>
 </table>
 
 #### Request body example
 
 ```json
-{"sms_message": "I will be there in a bit."}
+{"url": "http://api.tdispatch.com/tripthru"}
 ```
 
 #### Response
@@ -41,6 +32,8 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
  <tr><td>result_code</td><td>200</td><td></td></tr>
+
+
 </table>
 
 #### Response example
