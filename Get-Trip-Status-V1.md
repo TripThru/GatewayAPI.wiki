@@ -37,26 +37,24 @@ If successful, this method returns a response body with the following structure:
 
 ```json
 {
- "status": "OK",
- "status_code": 200,
- "trip": 
+ "result": "OK",
+ "result_code": 200,
+ "status": "dispatched",
+ "fleet": 
  {
-   "status": "dispatched",
-   "fleet": 
+   "ID": "503341000610",
+   "name": "Yellow Cab"
+ }
+ "driver": 
+ {
+   "ID": "505978567c33341000610",
+   "name": "Daniel",
+   "location": 
    {
-     "ID": "503341000610",
-     "name": "Yellow Cab",
-     "driver": 
-     {
-       "ID": "505978567c33341000610",
-       "name": "Daniel",
-       "location": 
-       {
-         "lat": 51.812321,
-         "lng": 0.123843,
-         "last_update": "2013-01-18T09:49:57+00:00"
-       }
-     }
+     "lat": 51.812321,
+     "lng": 0.123843,
+     "last_update": "2013-01-18T09:49:57+00:00"
    }
  }
 }
+```
