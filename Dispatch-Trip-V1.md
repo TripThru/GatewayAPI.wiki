@@ -1,6 +1,6 @@
-### POST /bookings/dispatch
+### POST /trip/dispatch
 
-Dispatches a booking to a fleet.
+Dispatches a trip to a fleet.
 
 #### Parameters
 
@@ -33,7 +33,7 @@ Dispatches a booking to a fleet.
  <tr><td>luggage</td><td>integer</td><td>Amount of luggage going to be in the car</td></tr>
  <tr><td>passengers</td><td>integer</td><td>Amount of persons going to be in the car</td></tr>
  <tr><td>payment_method</td><td>string</td><td>Payment method. Can be "cash", "account" or "credit-card"</td></tr>
- <tr><td>pre_paid</td><td>boolean</td><td>Sets the booking was pre paid via account or credit</td></tr>
+ <tr><td>pre_paid</td><td>boolean</td><td>Sets the trip was pre paid via account or credit</td></tr>
  <tr><td>quoted_price</td><td>string</td><td>Quoted price</td></tr>
 </table>
 
@@ -65,7 +65,7 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>status</td><td>"OK"</td><td></td></tr>
  <tr><td>status_code</td><td>200</td><td></td></tr>
- <tr><td>bookingID</td><td>string</td><td>A unique identifier to reference the booking</td></tr>
+ <tr><td>tripID</td><td>string</td><td>A unique identifier to reference the trip</td></tr>
 </table>
 #### Response example
 
