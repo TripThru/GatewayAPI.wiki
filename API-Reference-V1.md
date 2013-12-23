@@ -30,7 +30,7 @@ Do request of GET method if you want login form to be returned; do POST request 
 * [Dispatch trip](Dispatch trip V1)
 * [Get trip status](Get Trip Status V1)
 * [Update trip status](Update Trip Status V1)
-* [Send SMS](Send SMS V1)
+* [Send trip SMS](Send Trip SMS V1)
 * [Send trip receipt](Send Trip Receipt V1)
 * [Get API Info](Get API Info V1)
 * [Verify access token](Verify Access Token V1)
