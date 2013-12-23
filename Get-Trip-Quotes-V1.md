@@ -47,7 +47,7 @@ Can be called anonymously.
 
 ```json
 {
-    "passenger_ID": "51fbc4fea"
+    "passenger_ID": "51fbc4fea",
     "pickup_location": {
         "lat": 52.12588,
         "lng": 11.61150
