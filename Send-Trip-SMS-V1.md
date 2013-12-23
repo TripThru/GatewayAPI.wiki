@@ -1,6 +1,6 @@
-### POST /bookings/{bookingID}/send-sms
+### POST /trip/{tripID}/send-sms
 
-Sends an SMS message to the booking passenger
+Sends an SMS message to the trip passenger
 
 #### Parameters
 
