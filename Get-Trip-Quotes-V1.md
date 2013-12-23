@@ -2,12 +2,12 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>GET /bookings/quote</td><td>Gets a list of quotes for transportation.</td></tr>
+ <tr><td>get</td><td>GET /trip/quote</td><td>Gets a list of quotes for trip.</td></tr>
 </table>
 
 ## Details
 
-### GET /bookings/quotes
+### GET /trip/quotes
 
 Gets a list of quotes (price, ETA, vehicle types, etc.)   This method is always called before dispatch.  It determines availability, price, and many other things.
 
