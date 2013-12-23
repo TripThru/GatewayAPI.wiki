@@ -1,6 +1,6 @@
-### POST /bookings/{bookingID}/status
+### POST /trip/{tripID}/status
 
-Updates the booking status information
+Updates the trip status information
 
 #### Parameters
 
@@ -37,11 +37,15 @@ If successful, this method returns a response body with the following structure:
 
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
- <tr><td>status</td><td>"OK"</td><td></td></tr>
- <tr><td>status_code</td><td>200</td><td></td></tr>
+ <tr><td>result</td><td>"OK"</td><td></td></tr>
+ <tr><td>result_code</td><td>200</td><td></td></tr>
 </table>
 
 #### Response example
 
 ```json
-{"status": "OK", "status_code": 200}
+{
+ "result": "OK", 
+ "result_code": 200
+}
+```
