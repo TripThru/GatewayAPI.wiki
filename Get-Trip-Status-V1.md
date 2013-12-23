@@ -1,4 +1,4 @@
-### GET /trip/{tripID}/status
+### GET /trip/{ID}/status
 
 Returns the current status, sub statuses and driver status (including location tracking) of a given trip
 
