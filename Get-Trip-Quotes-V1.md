@@ -27,7 +27,7 @@ Can be called anonymously.
 <table>
 
 <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
-<tr><td>passenger_ID</td><td>string</td><td>passenger identifier (for ratings)</td></tr>
+<tr><td>passenger_ID</td><td>string</td><td>passenger identifier (optional)</td></tr>
 <tr><td>pickup_location</td><td>object</td><td>Pickup location object</td></tr>
 <tr><td>pickup_location.lat</td><td>double</td><td>Pickup location latitude</td></tr>
 <tr><td>pickup_location.lng</td><td>double</td><td>Pickup location longitude</td></tr>
@@ -38,7 +38,7 @@ Can be called anonymously.
 <tr><td>waypoints[n]</td><td>object</td><td>Waypoint object; has same format as pickup_location and dropoff_location</td></tr>
 <tr><td>pickup_time</td><td>timestamp</td><td>GMT time of the pickup. Follows ISO standard "%Y-%m-%dT%H:%M:%S"</td></tr>
 <tr><td>payment_method</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
-<tr><td>vehicle_type_ID</td><td>string</td><td>Vehicle type identifier</td></tr>
+<tr><td>vehicle_type_ID</td><td>string</td><td>Vehicle type identifier (optional)</td></tr>
 </tr>
 
 </table>
