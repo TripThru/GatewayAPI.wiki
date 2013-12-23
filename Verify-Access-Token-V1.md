@@ -2,12 +2,12 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>post</td><td>POST /fleet/verify-access-token</td><td>Returns True if access_token and client_id are authorized.</td></tr>
+ <tr><td>post</td><td>POST /verify-access-token</td><td>Returns True if access_token and client_id are authorized.</td></tr>
 </table>
 
 ## Details
 
-### POST /fleet/verify-access-token
+### POST /verify-access-token
 
 Check if access_token and client_id are authorized to make a braintree payment
 
