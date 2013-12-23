@@ -44,7 +44,7 @@ If successful, this method returns a response body with the following structure:
 	{
 		"ID": "503341000610",
 		"name": "Yellow Cab"
-	}
+	},
 	"driver": 
 	{
 		"ID": "505978567c33341000610",
