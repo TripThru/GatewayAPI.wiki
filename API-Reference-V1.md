@@ -26,12 +26,12 @@ Do request of GET method if you want login form to be returned; do POST request 
 ## Methods
 
 * [Get fleets](Get Fleets V1)
-* [Get booking quotes](Get Booking Quotes V1)
-* [Dispatch booking](Dispatch Booking V1)
-* [Get booking status](Get Booking Status V1)
-* [Update booking status](Update Booking Status V1)
-* [Send booking SMS](Send Booking SMS V1)
-* [Send booking receipt](Send Booking Receipt V1)
+* [Get trip quotes](Get Trip Quotes V1)
+* [Dispatch trip](Dispatch trip V1)
+* [Get trip status](Get Trip Status V1)
+* [Update trip status](Update Trip Status V1)
+* [Send SMS](Send SMS V1)
+* [Send trip receipt](Send Trip Receipt V1)
 * [Get API Info](Get API Info V1)
 * [Verify access token](Verify Access Token V1)
 
