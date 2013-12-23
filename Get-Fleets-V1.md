@@ -45,8 +45,7 @@ Can be called anonymously.
         "radius": 200.0
     },
     "vehicle_type_ID": "51fbd9d36e77c304c0fc4fea"
-}
-```
+}```
 
 #### Response
 
