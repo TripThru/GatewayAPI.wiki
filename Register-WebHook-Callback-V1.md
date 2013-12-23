@@ -1,6 +1,6 @@
-### POST /trip/{tripID}/send-sms
+### POST /webhook/callback
 
-Sends an SMS message to the trip passenger
+Registers the WebHook callback uri.  
 
 #### Parameters
 
