@@ -33,7 +33,6 @@ Dispatches a trip to a fleet.
  <tr><td>luggage</td><td>integer</td><td>Amount of luggage going to be in the car</td></tr>
  <tr><td>passengers</td><td>integer</td><td>Amount of persons going to be in the car</td></tr>
  <tr><td>payment_method</td><td>string</td><td>Payment method. Can be "cash", "account" or "credit-card"</td></tr>
- <tr><td>pre_paid</td><td>boolean</td><td>Sets the trip was pre paid via account or credit</td></tr>
  <tr><td>quoted_price</td><td>string</td><td>Quoted price</td></tr>
 </table>
 
@@ -41,9 +40,9 @@ Dispatches a trip to a fleet.
 
 ```json
 {"passenger": "50a738966e77c308c60048bf",
- "passenger_name": "Pablo Picasso"
- "passenger_phone": "+49123470416",
- "passenger_email": "pablo@tdispatch.com",
+ "passenger_name": "Edward Hamilton"
+ "passenger_phone": "4088132343",
+ "passenger_email": "edward.hamilton@tripthru.com",
  "pickup_time": "2013-05-07T10:30:00-02:00",
  "return_time": "2013-05-09T10:30:00-02:00",
  "pickup_location": {"lat": 52.552037, "lng": 13.387291},
@@ -51,9 +50,8 @@ Dispatches a trip to a fleet.
  "dropoff_location": {"lat": 52.53673, "lng": 13.379416},
  "luggage": 5,
  "passengers": 3,
- "extra_instructions": "The three guys in blue.",
+ "extra_instructions": "2 great big bears.",
  "payment_method": "cash",
- "pre_paid": false
  }
 ```
 
@@ -63,15 +61,15 @@ If successful, this method returns a response body with the following structure:
 
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
- <tr><td>status</td><td>"OK"</td><td></td></tr>
- <tr><td>status_code</td><td>200</td><td></td></tr>
+ <tr><td>result</td><td>"OK"</td><td></td></tr>
+ <tr><td>result_code</td><td>200</td><td></td></tr>
  <tr><td>tripID</td><td>string</td><td>A unique identifier to reference the trip</td></tr>
 </table>
 #### Response example
 
 ```json
 {
- "status": "OK",
- "status_code": 200
+ "result": "OK",
+ "result_code": 200
 }
 ```
