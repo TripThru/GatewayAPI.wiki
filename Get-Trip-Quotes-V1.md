@@ -27,7 +27,7 @@ Can be called anonymously.
 <table>
 
 <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
-<tr><td>customer_ID</td><td>string</td><td>customer identifier (for ratings)</td></tr>
+<tr><td>passenger_ID</td><td>string</td><td>passenger identifier (for ratings)</td></tr>
 <tr><td>pickup_location</td><td>object</td><td>Pickup location object</td></tr>
 <tr><td>pickup_location.lat</td><td>double</td><td>Pickup location latitude</td></tr>
 <tr><td>pickup_location.lng</td><td>double</td><td>Pickup location longitude</td></tr>
@@ -47,6 +47,7 @@ Can be called anonymously.
 
 ```json
 {
+    "passenger_ID": "51fbc4fea"
     "pickup_location": {
         "lat": 52.12588,
         "lng": 11.61150
