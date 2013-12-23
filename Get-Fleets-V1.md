@@ -85,7 +85,7 @@ If successful, this method returns a response body with the following structure:
         "price": "£ 160.65",
         "ETA": 600
     }]
-    "status_code": 200,
-    "status": "OK"
+    "result_code": 200,
+    "result": "OK"
 }
 ```
