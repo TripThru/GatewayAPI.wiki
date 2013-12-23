@@ -19,6 +19,7 @@ If successful, this method returns a response body with the following structure:
 
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
+ <tr><td>result</td><td>"OK"</td><td></td></tr>
  <tr><td>result_code</td><td>200</td><td></td></tr>
  <tr><td>status</td><td>string</td><td>Current trip status</td></tr>
  <tr><td>fleet</td><td>object</td><td>Current trip's fleet object</td></tr>
