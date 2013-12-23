@@ -36,20 +36,27 @@ If successful, this method returns a response body with the following structure:
 #### Response example
 
 ```json
-{"status": "OK",
+{
+ "status": "OK",
  "status_code": 200,
- "trip": {
+ "trip": 
+ {
    "status": "dispatched",
-   "fleet": {
+   "fleet": 
+   {
      "ID": "503341000610",
      "name": "Yellow Cab",
-   "driver": {
-     "ID": "505978567c33341000610",
-     "name": "Daniel",
-     "location": {
-       "lat": 51.812321,
-       "lng": 0.123843,
-       "last_update": "2013-01-18T09:49:57+00:00"}
+     "driver": 
+     {
+       "ID": "505978567c33341000610",
+       "name": "Daniel",
+       "location": 
+       {
+         "lat": 51.812321,
+         "lng": 0.123843,
+         "last_update": "2013-01-18T09:49:57+00:00"
+       }
      }
-    }
-  }
+   }
+ }
+}
