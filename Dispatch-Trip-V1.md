@@ -40,7 +40,7 @@ Dispatches a trip to a fleet.
 
 ```json
 {"passenger": "50a738966e77c308c60048bf",
- "passenger_name": "Edward Hamilton"
+ "passenger_name": "Edward Hamilton",
  "passenger_phone": "4088132343",
  "passenger_email": "edward.hamilton@tripthru.com",
  "pickup_time": "2013-05-07T10:30:00-02:00",
@@ -70,7 +70,7 @@ If successful, this method returns a response body with the following structure:
 ```json
 {
  "result": "OK",
- "result_code": 200
+ "result_code": 200,
  "tripID": "deo2p3lf2s",
 }
 ```
