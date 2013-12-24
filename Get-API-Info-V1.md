@@ -32,10 +32,10 @@ If successful, this method returns a response body with the following structure:
  <tr><td>result</td><td>"OK"</td><td></td></tr>
  <tr><td>result_code</td><td>200</td><td></td></tr>
  <tr><td>api</td><td>string</td><td>API name</td></tr>
- <tr><td>application</td><td>object</td><td>Application object</td></tr>
- <tr><td>application.client_id</td><td>string</td><td>Client ID</td></tr>
- <tr><td>application.name</td><td>string</td><td>Client name</td></tr>
- <tr><td>application.email</td><td>string</td><td>Client email</td></tr>
+ <tr><td>client</td><td>object</td><td>Client object</td></tr>
+ <tr><td>client.ID</td><td>string</td><td>Client ID</td></tr>
+ <tr><td>client.name</td><td>string</td><td>Client name</td></tr>
+ <tr><td>client.email</td><td>string</td><td>Client email</td></tr>
  <tr><td>fleet</td><td>object</td><td>Fleet object</td></tr>
  <tr><td>fleet.ID</td><td>string</td><td>Current trip's fleet identifier</td></tr>
  <tr><td>fleet.name</td><td>string</td><td>Current trip's fleet name</td></tr>
@@ -47,8 +47,8 @@ If successful, this method returns a response body with the following structure:
 
 ```json
 { "api" : "gateway",
-  "application" : {
-      "client_id" : "w3byMjz",
+  "client" : {
+      "ID" : "w3byMjz",
       "email" : "support@newyork_limo.com",
       "name" : "Limo Sys dispatch system"
     },
