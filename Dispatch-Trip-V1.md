@@ -71,5 +71,6 @@ If successful, this method returns a response body with the following structure:
 {
  "result": "OK",
  "result_code": 200
+ "tripID": "deo2p3lf2s",
 }
 ```
