@@ -2,7 +2,7 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>GET /trip/quote</td><td>Gets a list of quotes for trip.</td></tr>
+ <tr><td>get</td><td>GET /trip/quotes</td><td>Gets a list of quotes for trip.</td></tr>
 </table>
 
 ## Details
