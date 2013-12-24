@@ -100,7 +100,7 @@ If successful, this method returns a response body with the following structure:
         "distance": 158.588,
         "price": "£ 160.65",
         "ETA": 600
-    }]
+    }],
     "result_code": 200,
     "result": "OK"
 }
