@@ -21,7 +21,16 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
  <tr><td>result_code</td><td>200</td><td></td></tr>
- <tr><td>status</td><td>string</td><td>Current trip status</td></tr>
+ <tr><td>status</td><td>string</td><td>
+<ul>
+ <li>confirmed</li>
+ <li>completed</li>
+ <li>rejected</li>
+ <li>enroute</li>
+ <li>pickedup</li>
+ <li>droppedoff</li>
+ <li>cancelled</li>
+</ul>
  <tr><td>fleet</td><td>object</td><td>Current trip's fleet object</td></tr>
  <tr><td>fleet.ID</td><td>string</td><td>Current trip's fleet identifier</td></tr>
  <tr><td>fleet.name</td><td>string</td><td>Current trip's fleet name</td></tr>
