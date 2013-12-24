@@ -59,8 +59,8 @@ If successful, this method returns a response body with the following structure:
 `<tr><td>count</td><td>integer</td><td>The number of fleets in the list</td></tr>
  <tr><td>fleets</td><td>list</td><td>Fleet objects list</td></tr>
  <tr><td>fleets[n]</td><td>object</td><td>Fleet objects</td></tr>
- <tr><td>fleets[n].partner_ID</td><td>string</td><td>Partner unique identifier</td></tr>
- <tr><td>fleets[n].partner_name</td><td>string</td><td>Partner name</td></tr>
+ <tr><td>fleets[n].network_ID</td><td>string</td><td>Network unique identifier</td></tr>
+ <tr><td>fleets[n].network_name</td><td>string</td><td>Network name</td></tr>
  <tr><td>fleets[n].fleet_ID</td><td>string</td><td>Fleet unique identifier</td></tr>
  <tr><td>fleets[n].fleet_name</td><td>string</td><td>Fleet name</td></tr>
 `<tr><td>fleets[n].coverage_count</td><td>integer</td><td>Number of coverage areas for this fleet</td></tr>
@@ -80,6 +80,8 @@ If successful, this method returns a response body with the following structure:
 ```json
 {
     "fleets": [{
+        "network_ID": "abkdiekd",
+        "network_name": "T Dispatch",
         "fleet_ID": "11lk34",
         "fleet_name": "Yellow Cab",
         "vehicle_type_ID": "3lkgrigkl",
