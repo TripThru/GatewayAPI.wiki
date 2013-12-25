@@ -29,15 +29,15 @@ Can be called anonymously.
 <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
 <tr><td>max_quotes</td><td>string</td><td>Max number of quotes</td></tr>
 <tr><td>passenger_ID</td><td>string</td><td>passenger identifier (optional)</td></tr>
+<tr><td>pickup_time</td><td>timestamp</td><td>GMT time of the pickup. </td></tr>
 <tr><td>pickup_location</td><td>object</td><td>Pickup location object</td></tr>
 <tr><td>pickup_location.lat</td><td>double</td><td>Pickup location latitude</td></tr>
 <tr><td>pickup_location.lng</td><td>double</td><td>Pickup location longitude</td></tr>
 <tr><td>dropoff_location</td><td>object</td><td>Dropoff location object (optional)</td></tr>
-<tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude</td></tr>
-<tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude</td></tr>
+<tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude (optional)</td></tr>
+<tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude (optional)</td></tr>
 <tr><td>waypoints</td><td>list</td><td>List of waypoints in order they should be visited, first one with 0 index (optional)</td></tr>
-<tr><td>waypoints[n]</td><td>object</td><td>Waypoint object; has same format as pickup_location and dropoff_location</td></tr>
-<tr><td>pickup_time</td><td>timestamp</td><td>GMT time of the pickup. </td></tr>
+<tr><td>waypoints[n]</td><td>object</td><td>Waypoint object; has same format as pickup_location and dropoff_location (optional)</td></tr>
 <tr><td>payment_method</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
 <tr><td>vehicle_type_ID</td><td>string</td><td>Vehicle type identifier (optional)</td></tr>
 <tr><td>max_price</td><td>double</td><td>Max price (optional)</td></tr>
