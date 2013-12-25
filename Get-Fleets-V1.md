@@ -84,12 +84,12 @@ If successful, this method returns a response body with the following structure:
         "network_name": "T Dispatch",
         "fleet_ID": "11lk34",
         "fleet_name": "Yellow Cab",
-        "vehicle_type_ID": "3lkgrigkl",
-        "duration": 6959,
-        "distance": 158.588,
-        "price": "£ 160.65",
-        "ETA": 600
-    }]
+        "coverage": [{
+          "lat": 52.12588,
+          "lng": 11.61150,
+          "radius": 200.0 }],
+        "vehicle_types": ["compact", "sedan"]
+    }],
     "result_code": 200,
     "result": "OK"
 }
