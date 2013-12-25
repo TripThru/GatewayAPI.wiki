@@ -82,6 +82,7 @@ If successful, this method returns a response body with the following structure.
 `<tr><td>count</td><td>integer</td><td>The number of quotes in the list</td></tr>
  <tr><td>quotes</td><td>list</td><td>Quote objects list</td></tr>
  <tr><td>quotes[n]</td><td>object</td><td>Quote objects</td></tr>
+ <tr><td>quotes[n].quote_ID</td><td>string</td><td>Quote unique identifier (optional)</td></tr>
  <tr><td>quotes[n].network_ID</td><td>string</td><td>Network unique identifier</td></tr>
  <tr><td>quotes[n].network_name</td><td>string</td><td>Network name</td></tr>
  <tr><td>quotes[n].fleet_ID</td><td>string</td><td>Fleet unique identifier (optional)</td></tr>
