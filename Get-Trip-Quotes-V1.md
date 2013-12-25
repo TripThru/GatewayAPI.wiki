@@ -83,8 +83,8 @@ If successful, this method returns a response body with the following structure.
  <tr><td>quotes[n]</td><td>object</td><td>Quote objects</td></tr>
  <tr><td>quotes[n].network_ID</td><td>string</td><td>Network unique identifier</td></tr>
  <tr><td>quotes[n].network_name</td><td>string</td><td>Network name</td></tr>
- <tr><td>quotes[n].fleet_ID</td><td>string</td><td>Fleet unique identifier</td></tr>
- <tr><td>quotes[n].fleet_name</td><td>string</td><td>Fleet name</td></tr>
+ <tr><td>quotes[n].fleet_ID</td><td>string</td><td>Fleet unique identifier (optional)</td></tr>
+ <tr><td>quotes[n].fleet_name</td><td>string</td><td>Fleet name (optional)</td></tr>
  <tr><td>quotes[n].driver_ID</td><td>string</td><td>Driver unique identifier (optional)</td></tr>
  <tr><td>quotes[n].driver_name</td><td>string</td><td>Driver name (optional)</td></tr>
  <tr><td>quotes[n].rating</td><td>int</td><td>Netflix style rating matching passenger with fleet and/or driver (optional)</td></tr>
@@ -100,6 +100,8 @@ If successful, this method returns a response body with the following structure.
 ```json
 {
     "quotes": [{
+        "network_ID": "1aaa34",
+        "network_name": "T Dispatch",
         "fleet_ID": "11lk34",
         "fleet_name": "Yellow Cab",
         "vehicle_type_ID": "3lkgrigkl",
