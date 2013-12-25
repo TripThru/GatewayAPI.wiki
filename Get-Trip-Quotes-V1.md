@@ -72,7 +72,7 @@ Can be called anonymously.
 
 #### Response
 
-If successful, this method returns a response body with the following structure.  Note that all fields may not be returned.
+If successful, this method returns a response body with the following structure.  Note that all fields may not be returned.  It is up to the caller to reject a quote if the desired fields are not provided.
 
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
