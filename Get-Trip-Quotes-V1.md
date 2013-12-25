@@ -72,7 +72,7 @@ Can be called anonymously.
 
 #### Response
 
-If successful, this method returns a response body with the following structure:
+If successful, this method returns a response body with the following structure.  Note that all fields may not be returned.
 
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
@@ -85,12 +85,12 @@ If successful, this method returns a response body with the following structure:
  <tr><td>quotes[n].fleet_name</td><td>string</td><td>Fleet name</td></tr>
  <tr><td>quotes[n].driver_ID</td><td>string</td><td>Driver unique identifier (optional)</td></tr>
  <tr><td>quotes[n].driver_name</td><td>string</td><td>Driver name (optional)</td></tr>
- <tr><td>quotes[n].rating</td><td>int</td><td>Netflix style rating matching passenger with fleet and/or driver</td></tr>
+ <tr><td>quotes[n].rating</td><td>int</td><td>Netflix style rating matching passenger with fleet and/or driver (optional)</td></tr>
  <tr><td>quotes[n].vehicle_type_ID</td><td>string</td><td>Vehicle type identifier</td></tr>
- <tr><td>quotes[n].price</td><td>string</td><td>String containing formatted total price</td></tr>
- <tr><td>quotes[n].distance</td><td>object</td><td>Distance in km</td></tr>
- <tr><td>quotes[n].duration</td><td>int</td><td>Duration in seconds</td></tr>
- <tr><td>quotes[n].ETA</td><td>int</td><td>Estimated time of arrival in seconds</td></tr>
+ <tr><td>quotes[n].price</td><td>string</td><td>String containing formatted total price (optional)</td></tr>
+ <tr><td>quotes[n].distance</td><td>object</td><td>Distance in km (optional)</td></tr>
+ <tr><td>quotes[n].duration</td><td>int</td><td>Duration in seconds (optional)</td></tr>
+ <tr><td>quotes[n].ETA</td><td>int</td><td>Estimated time of arrival in seconds (optional)</td></tr>
 </table>
 
 #### Response example
