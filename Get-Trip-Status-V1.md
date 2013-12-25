@@ -31,6 +31,9 @@ If successful, this method returns a response body with the following structure:
  <li>droppedoff</li>
  <li>cancelled</li>
 </ul>
+ <tr><td>network</td><td>object</td><td>Current trip's network object</td></tr>
+ <tr><td>network.ID</td><td>string</td><td>Current trip's network identifier</td></tr>
+ <tr><td>network.name</td><td>string</td><td>Current trip's network name</td></tr>
  <tr><td>fleet</td><td>object</td><td>Current trip's fleet object</td></tr>
  <tr><td>fleet.ID</td><td>string</td><td>Current trip's fleet identifier</td></tr>
  <tr><td>fleet.name</td><td>string</td><td>Current trip's fleet name</td></tr>
