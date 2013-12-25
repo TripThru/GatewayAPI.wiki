@@ -66,7 +66,7 @@ If successful, this method returns a response body with the following structure:
 		{
 			"lat": 51.812321,
 			"lng": 0.123843,
-			"last_update": "2013-01-18T09:49:57+00:00"
+			"last_update": "2013-01-18T09:49:57Z"
 		}
 	}
 }
