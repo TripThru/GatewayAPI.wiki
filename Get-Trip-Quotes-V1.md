@@ -9,7 +9,7 @@
 
 ### GET /trip/quotes
 
-Gets a list of quotes (price, ETA, vehicle types, etc.)   This method is always called before dispatch.  It determines availability, price, and many other things.
+Gets a list of quotes (price, ETA, vehicle types, etc.)   This method is always called before dispatch.  It determines availability, price, and many other things.  Use in conjunction with max_quotes parameter, this method also serve as find best network / fleet / driver.   Within the max_quotes constraint, TripThru will return the max_quotes "best" quotes, given the request parameters.   Likewise, it up to the integrated partners do the same (within their network or fleet), when they receive a "Get Trip Quotes" request from TripThru.
 
 ### Visibility
 
@@ -27,6 +27,7 @@ Can be called anonymously.
 <table>
 
 <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
+<tr><td>max_quotes</td><td>string</td><td>Max number of quotes</td></tr>
 <tr><td>passenger_ID</td><td>string</td><td>passenger identifier (optional)</td></tr>
 <tr><td>pickup_location</td><td>object</td><td>Pickup location object</td></tr>
 <tr><td>pickup_location.lat</td><td>double</td><td>Pickup location latitude</td></tr>
