@@ -16,6 +16,7 @@ Dispatches a trip to a fleet.
  <tr><td>passenger_ID</td><td>string</td><td>Passenger's unique identifier</td></tr>
  <tr><td>passenger_name</td><td>string</td><td>Passenger name (optional)</td></tr>
  <tr><td>passenger_phone</td><td>string</td><td>Passenger phone (optional)</td></tr>
+ <tr><td>network_ID</td><td>string</td><td>network_ID (optional)</td></tr>
  <tr><td>fleet_ID</td><td>string</td><td>fleet_ID (optional)</td></tr>
  <tr><td>driver_ID</td><td>string</td><td>driver_ID (optional)</td></tr>
  <tr><td>pickup_time</td><td>timestamp</td><td>Pickup time</td></tr>
