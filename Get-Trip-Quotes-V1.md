@@ -9,7 +9,7 @@
 
 ### GET /trip/quotes
 
-Gets a list of quotes (price, ETA, vehicle types, etc.)   This method is always called before dispatch.  It determines availability, price, and many other things.  Use in conjunction with max_quotes parameter, this method also serve as find best network / fleet / driver.   Within the max_quotes constraint, TripThru will return the max_quotes "best" quotes, given the request parameters.   Likewise, it up to the integrated partners do the same (within their network or fleet -- to the degree that they want to), when they receive a "Get Trip Quotes" request from TripThru.  Also note, that price, duration, and distance, can only be included in the response if the drop-off location has been given.
+Gets a list of quotes (price, ETA, vehicle types, etc.)   This method is always called before dispatch.  It determines availability, price, and many other things.  Use in conjunction with max_quotes parameter, this method also serves to find "best" networks / fleets / drivers.   Within the max_quotes constraint, TripThru will return the max_quotes "best" quotes, given the request parameters.   Likewise, it up to the integrated partners do the same (within their network or fleet -- to the degree that they want to), when they receive a "Get Trip Quotes" request from TripThru.  Also note, that price, duration, and distance, can only be included in the response if the drop-off location has been given.
 
 ### Visibility
 
