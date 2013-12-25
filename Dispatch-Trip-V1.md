@@ -1,6 +1,6 @@
 ### POST /trip/dispatch
 
-Dispatches a trip to a fleet.
+Dispatches a trip to a fleet.  This method can be used in conjunction with "Get Trip Quotes", or without it.
 
 #### Parameters
 
@@ -16,6 +16,7 @@ Dispatches a trip to a fleet.
  <tr><td>passenger_ID</td><td>string</td><td>Passenger's unique identifier</td></tr>
  <tr><td>passenger_name</td><td>string</td><td>Passenger name (optional)</td></tr>
  <tr><td>passenger_phone</td><td>string</td><td>Passenger phone (optional)</td></tr>
+ <tr><td>quote_ID</td><td>string</td><td>quote_ID (optional)</td></tr>
  <tr><td>network_ID</td><td>string</td><td>network_ID (optional)</td></tr>
  <tr><td>fleet_ID</td><td>string</td><td>fleet_ID (optional)</td></tr>
  <tr><td>driver_ID</td><td>string</td><td>driver_ID (optional)</td></tr>
