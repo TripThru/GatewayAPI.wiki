@@ -1,4 +1,4 @@
-### POST /trip/{tripID}/rate
+### POST /trip/{tripID}/rating
 
 Rate the trip.  Either the passenger or originating network can rate the trip or the driver / servicing fleet / network can rate the trip.   Rating is between 1 - 5 stars and is similar to Netflix ratings.
 
