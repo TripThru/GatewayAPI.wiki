@@ -40,7 +40,7 @@ Can be called anonymously.
 <tr><td>payment_method</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
 <tr><td>vehicle_type_ID</td><td>string</td><td>Vehicle type identifier (optional)</td></tr>
 <tr><td>max_price</td><td>double</td><td>Max price (optional)</td></tr>
-<tr><td>min_rating</td><td>int</td><td>Min rating</td></tr>
+<tr><td>min_rating</td><td>int</td><td>Min rating (optional)</td></tr>
 </tr>
 
 </table>
