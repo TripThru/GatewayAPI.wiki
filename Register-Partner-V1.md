@@ -1,6 +1,6 @@
 ### POST /partner/callback
 
-Registers the partner WebHook callback URL.  This is how TripThru knows about a knew partner.  Since all partner support the Get Partners API call, it is through that method that the partner details are revealed.
+Registers the partner WebHook callback URL.  This is how TripThru knows about a new partner.  Since all partners support the "Get Partners" API call, it is through that method that the partner details are revealed.
 
 We will append /gateway/v1/ to the registered callback URL.  For example.
 
