@@ -89,6 +89,16 @@ If successful, this method returns a response body with the following structure:
           "lng": 11.61150,
           "radius": 200.0 }],
         "vehicle_types": ["compact", "sedan"]
+    }, {
+        "network_ID": "azzdflkd",
+        "network_name": "Mobile Knowledge",
+        "fleet_ID": "11lk34",
+        "fleet_name": "Luxor Cab",
+        "coverage": [{
+          "lat": 22.12588,
+          "lng": 11.61150,
+          "radius": 100.0 }],
+        "vehicle_types": ["compact", "sedan"]
     }],
     "result_code": 200,
     "result": "OK"
