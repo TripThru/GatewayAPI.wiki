@@ -25,7 +25,7 @@ Do request of GET method if you want login form to be returned; do POST request 
 
 ## Methods
 
-* [Register WebHook callback](Register WebHook Callback V1)
+* [Register partner](Register Partner V1)
 * [Get API Info](Get API Info V1)
 * [Get partners](Get Partners V1)
 * [Get trip quotes](Get Trip Quotes V1)
