@@ -1,6 +1,7 @@
-### POST /webhook/callback
+### POST /partner/callback
 
-Registers the WebHook callback URL.  
+Registers the partner WebHook callback URL.  This is how TripThru knows about a knew partner.  Since all partner support the Get Partners API call, it is through that method that the partner details are revealed.
+
 We will append /gateway/v1/ to the registered callback URL.  For example.
 
 'http://api.tdispatch.com/tripthru'  would become 'http://api.tdispatch.com/tripthru/gateway/v1'
@@ -15,7 +16,7 @@ We will append /gateway/v1/ to the registered callback URL.  For example.
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>url</td><td>string</td><td>WebHook callback URL</td></tr>
+ <tr><td>callback_url</td><td>string</td><td>WebHook callback URL</td></tr>
 </table>
 
 #### Request body example
