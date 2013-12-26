@@ -2,12 +2,12 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>GET /fleets</td><td>Gets a list of all networks / fleets that TripThru is partnered with, and their coverage areas</td></tr>
+ <tr><td>get</td><td>GET /partners</td><td>Gets a list of all networks / fleets that TripThru is partnered with, and their coverage areas</td></tr>
 </table>
 
 ## Details
 
-### GET /fleets
+### GET /partners
 
 Gets a list of all fleets that meet the filter criteria. If there is no filter defined, then it returns all fleet that are partnered with TripThru.   TripThru will use this method to populate its coverage map.
 
