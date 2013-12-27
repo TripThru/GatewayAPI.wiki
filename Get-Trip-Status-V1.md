@@ -43,7 +43,10 @@ If successful, this method returns a response body with the following structure:
  <tr><td>driver.location</td><td>object</td><td>Current trip's driver location information</td></tr>
  <tr><td>driver.location.lat</td><td>float</td><td>Driver location latitude</td></tr>
  <tr><td>driver.location.lng</td><td>float</td><td>Driver location longitude</td></tr>
- <tr><td>driver.location.last_updated</td><td>timestamp</td><td>Driver last location update date/time</td></tr>
+ <tr><td>driver.location.last_updated</td><td>timestamp</td><td>Driver last location update date/time</td>
+ <tr><td>vehicle_type</td><td>string</td><td>Vehicle type assigned</td></tr>
+
+</tr>
 </table>
 
 #### Response example
