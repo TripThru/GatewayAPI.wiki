@@ -16,6 +16,7 @@ We will append /gateway/v1/ to the registered callback URL.  For example.
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
+ <tr><td>name</td><td>string</td><td>Partner name</td></tr>
  <tr><td>callback_url</td><td>string</td><td>WebHook callback URL</td></tr>
 </table>
 
