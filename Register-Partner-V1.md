@@ -33,7 +33,7 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
  <tr><td>result_code</td><td>200</td><td></td></tr>
-
+ <tr><td>ID</td><td>string</td><td>Unique identifier assigned by TripThru</td></tr>
 
 </table>
 
