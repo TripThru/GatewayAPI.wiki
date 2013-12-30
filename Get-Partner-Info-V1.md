@@ -2,12 +2,12 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>GET /partners</td><td>Gets a list of all networks / fleets that TripThru is partnered with, and their coverage areas</td></tr>
+ <tr><td>get</td><td>GET /PartnerInfo</td><td>Gets a list of all networks / fleets that TripThru is partnered with, and their coverage areas</td></tr>
 </table>
 
 ## Details
 
-### GET /partners
+### GET /PartnerInfo
 
 Gets a list of all fleets that meet the filter criteria. If there is no filter defined, then it returns all fleet that are partnered with TripThru.   TripThru will use this method to populate its coverage map.
 
@@ -27,8 +27,8 @@ Can be called anonymously.
 <table>
 <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
 <tr><td>coverage</td><td>object</td><td>Filter -- coverage object (optional)</td></tr>
-<tr><td>coverage.lat</td><td>double</td><td>Coverage latitude</td></tr>
-<tr><td>coverage.lng</td><td>double</td><td>Coverage longitude</td></tr>
+<tr><td>coverage.lat</td><td>double</td><td>Coverage center latitude (optional)</td></tr>
+<tr><td>coverage.lng</td><td>double</td><td>Coverage center longitude (optional)</td></tr>
 <tr><td>coverage.radius</td><td>double</td><td>Coverage radius in km (optional)</td></tr>
 <tr><td>vehicle_type_ID</td><td>string</td><td>Filter -- Vehicle type identifier (optional)</td></tr>
 </tr>
@@ -59,8 +59,8 @@ If successful, this method returns a response body with the following structure:
 `<tr><td>count</td><td>integer</td><td>The number of fleets in the list</td></tr>
  <tr><td>fleets</td><td>list</td><td>Fleet objects list</td></tr>
  <tr><td>fleets[n]</td><td>object</td><td>Fleet objects</td></tr>
- <tr><td>fleets[n].network_ID</td><td>string</td><td>Network unique identifier</td></tr>
- <tr><td>fleets[n].network_name</td><td>string</td><td>Network name</td></tr>
+ <tr><td>fleets[n].partner_ID</td><td>string</td><td>Partner unique identifier (assigned by TripThru)</td></tr>
+ <tr><td>fleets[n].partner_name</td><td>string</td><td>Partner name</td></tr>
  <tr><td>fleets[n].fleet_ID</td><td>string</td><td>Fleet unique identifier</td></tr>
  <tr><td>fleets[n].fleet_name</td><td>string</td><td>Fleet name</td></tr>
 `<tr><td>fleets[n].coverage_count</td><td>integer</td><td>Number of coverage areas for this fleet</td></tr>
@@ -80,8 +80,8 @@ If successful, this method returns a response body with the following structure:
 ```json
 {
     "fleets": [{
-        "network_ID": "abkdiekd",
-        "network_name": "T Dispatch",
+        "partner_ID": "abkdiekd",
+        "partner_name": "T Dispatch",
         "fleet_ID": "11lk34",
         "fleet_name": "Yellow Cab",
         "coverage": [{
@@ -90,8 +90,8 @@ If successful, this method returns a response body with the following structure:
           "radius": 200.0 }],
         "vehicle_types": ["compact", "sedan"]
     }, {
-        "network_ID": "azzdflkd",
-        "network_name": "Mobile Knowledge",
+        "partner_ID": "azzdflkd",
+        "partner_name": "Mobile Knowledge",
         "fleet_ID": "11lk34",
         "fleet_name": "Luxor Cab",
         "coverage": [{
