@@ -104,8 +104,8 @@ If successful, this method returns a response body with the following structure.
 ```json
 {
     "quotes": [{
-        "network_ID": "1aaa34",
-        "network_name": "T Dispatch",
+        "partner_ID": "1aaa34",
+        "partner_name": "T Dispatch",
         "fleet_ID": "11lk34",
         "fleet_name": "Yellow Cab",
         "vehicle_type_ID": "3lkgrigkl",
