@@ -23,7 +23,7 @@ We will append /gateway/v1/ to the registered callback URL.  For example.
 #### Request body example
 
 ```json
-{"url": "http://api.tdispatch.com/tripthru"}
+{"name": "partner", "callback_url": "http://api.tdispatch.com/tripthru"}
 ```
 
 #### Response
@@ -41,5 +41,5 @@ If successful, this method returns a response body with the following structure:
 #### Response example
 
 ```json
-{"result": "OK", "result_code": 200}
+{"result": "OK", "result_code": 200, "ID": 18}
 ```
