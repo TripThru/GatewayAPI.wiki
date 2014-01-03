@@ -26,11 +26,12 @@ Can be called anonymously.
 
 <table>
 <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
-<tr><td>coverage</td><td>object</td><td>Filter -- coverage object (optional)</td></tr>
-<tr><td>coverage.lat</td><td>double</td><td>Coverage center latitude (optional)</td></tr>
-<tr><td>coverage.lng</td><td>double</td><td>Coverage center longitude (optional)</td></tr>
-<tr><td>coverage.radius</td><td>double</td><td>Coverage radius in km (optional)</td></tr>
-<tr><td>vehicle_types</td><td>array</td><td>Filter -- Vehicle type identifier (optional)</td></tr>
+<tr><td>zone</td><td>list</td><td>Filter -- zone object list (optional)</td></tr>
+<tr><td>zone[n].location</td><td>object</td><td>location object</td></tr>
+<tr><td>zone[n].location.lat</td><td>double</td><td>Coverage center latitude </td></tr>
+<tr><td>zone[n].location.lng</td><td>double</td><td>Coverage center longitude </td></tr>
+<tr><td>zone[n].radius</td><td>double</td><td>Coverage radius in km </td></tr>
+<tr><td>vehicle_types</td><td>list</td><td>Filter -- Vehicle type identifier (optional)</td></tr>
 </tr>
 
 </table>
@@ -39,9 +40,11 @@ Can be called anonymously.
 
 ```json
 {
-    "coverage": {
-        "lat": 52.12588,
-        "lng": 11.61150,
+    "zone": {
+        "location": {
+            "lat": 52.12588,
+            "lng": 11.61150
+        },
         "radius": 200.0
     },
     "vehicle_types": [
@@ -65,13 +68,12 @@ If successful, this method returns a response body with the following structure:
  <tr><td>fleets[n].partner_name</td><td>string</td><td>Partner name</td></tr>
  <tr><td>fleets[n].fleet_ID</td><td>string</td><td>Fleet unique identifier</td></tr>
  <tr><td>fleets[n].fleet_name</td><td>string</td><td>Fleet name</td></tr>
-`<tr><td>fleets[n].coverage_count</td><td>integer</td><td>Number of coverage areas for this fleet</td></tr>
- <tr><td>fleets[n].coverage</td><td>list</td><td>Overage objects list</td></tr>
- <tr><td>fleets[n].coverage[n]</td><td>object</td><td>Coverage objects</td></tr>
- <tr><td>fleets[n].coverage[n].lat</td><td>double</td><td>Coverage latitude</td></tr>
- <tr><td>fleets[n].coverage[n].lng</td><td>double</td><td>Coverage longitude</td></tr>
- <tr><td>fleets[n].coverage[n].radius</td><td>double</td><td>Coverage radius in km (optional)</td></tr>
- <tr><td>fleets[n].vehicle_types</td><td>array</td><td>Vehicle type objects list</td></tr>
+ <tr><td>fleets[n].zone</td><td>list</td><td>Zone objects list</td></tr>
+ <tr><td>fleets[n].zone[n].location</td><td>object</td><td>Zone location object</td></tr>
+ <tr><td>fleets[n].zone[n].location.lat</td><td>double</td><td>Coverage latitude</td></tr>
+ <tr><td>fleets[n].zone[n].location.lng</td><td>double</td><td>Coverage longitude</td></tr>
+ <tr><td>fleets[n].zone[n].radius</td><td>double</td><td>Coverage radius in km (optional)</td></tr>
+ <tr><td>fleets[n].vehicle_types</td><td>list</td><td>Vehicle type objects list</td></tr>
 </table>
 
 #### Response example
@@ -83,9 +85,11 @@ If successful, this method returns a response body with the following structure:
         "partner_name": "T Dispatch",
         "fleet_ID": "11lk34",
         "fleet_name": "Yellow Cab",
-        "coverage": [{
-          "lat": 52.12588,
-          "lng": 11.61150,
+        "zone": [{
+          "location"; {
+              "lat": 52.12588,
+              "lng": 11.61150
+          },
           "radius": 200.0 }],
         "vehicle_types": ["compact", "sedan"]
     }, {
@@ -93,9 +97,11 @@ If successful, this method returns a response body with the following structure:
         "partner_name": "Mobile Knowledge",
         "fleet_ID": "11lk34",
         "fleet_name": "Luxor Cab",
-        "coverage": [{
-          "lat": 22.12588,
-          "lng": 11.61150,
+        "zone": [{
+          "location": {
+               "lat": 22.12588,
+              "lng": 11.61150
+          },
           "radius": 100.0 }],
         "vehicle_types": ["compact", "sedan"]
     }],
