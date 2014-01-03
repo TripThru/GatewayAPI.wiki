@@ -72,7 +72,7 @@ If successful, this method returns a response body with the following structure:
  <tr><td>fleets[n].zone[n].location</td><td>object</td><td>Zone location object</td></tr>
  <tr><td>fleets[n].zone[n].location.lat</td><td>double</td><td>Coverage latitude</td></tr>
  <tr><td>fleets[n].zone[n].location.lng</td><td>double</td><td>Coverage longitude</td></tr>
- <tr><td>fleets[n].zone[n].radius</td><td>double</td><td>Coverage radius in km (optional)</td></tr>
+ <tr><td>fleets[n].zone[n].radius</td><td>double</td><td>Coverage radius in km</td></tr>
  <tr><td>fleets[n].vehicle_types</td><td>list</td><td>Vehicle type objects list</td></tr>
 </table>
 
