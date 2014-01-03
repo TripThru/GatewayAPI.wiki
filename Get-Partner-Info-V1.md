@@ -30,7 +30,7 @@ Can be called anonymously.
 <tr><td>coverage.lat</td><td>double</td><td>Coverage center latitude (optional)</td></tr>
 <tr><td>coverage.lng</td><td>double</td><td>Coverage center longitude (optional)</td></tr>
 <tr><td>coverage.radius</td><td>double</td><td>Coverage radius in km (optional)</td></tr>
-<tr><td>vehicle_type_ID</td><td>string</td><td>Filter -- Vehicle type identifier (optional)</td></tr>
+<tr><td>vehicle_types</td><td>array</td><td>Filter -- Vehicle type identifier (optional)</td></tr>
 </tr>
 
 </table>
@@ -44,7 +44,10 @@ Can be called anonymously.
         "lng": 11.61150,
         "radius": 200.0
     },
-    "vehicle_type_ID": "51fbd9d36e77c304c0fc4fea"
+    "vehicle_types": [
+        "compact",
+        "sedan"
+    ]
 }
 ```
 
@@ -69,10 +72,7 @@ If successful, this method returns a response body with the following structure:
  <tr><td>fleets[n].coverage[n].lat</td><td>double</td><td>Coverage latitude</td></tr>
  <tr><td>fleets[n].coverage[n].lng</td><td>double</td><td>Coverage longitude</td></tr>
  <tr><td>fleets[n].coverage[n].radius</td><td>double</td><td>Coverage radius in km (optional)</td></tr>
-`<tr><td>fleets[n].vehicle_type_count</td><td>integer</td><td>Number of vehicle types for this fleet</td></tr>
- <tr><td>fleets[n].vehicle_types</td><td>list</td><td>Vehicle type objects list</td></tr>
- <tr><td>fleets[n].vehicle_types[n]</td><td>object</td><td>vehicle_types objects</td></tr>
- <tr><td>fleets[n].vehicle_type_ID[n]</td><td>string</td><td>Vehicle type identifier</td></tr>
+ <tr><td>fleets[n].vehicle_types</td><td>array</td><td>Vehicle type objects list</td></tr>
 </table>
 
 #### Response example
