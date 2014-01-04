@@ -27,9 +27,9 @@ Can be called anonymously.
 <table>
 <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
 <tr><td>zone</td><td>list</td><td>Filter -- zone object list (optional)</td></tr>
-<tr><td>zone[n].location</td><td>object</td><td>location object</td></tr>
-<tr><td>zone[n].location.lat</td><td>double</td><td>Coverage center latitude </td></tr>
-<tr><td>zone[n].location.lng</td><td>double</td><td>Coverage center longitude </td></tr>
+<tr><td>zone[n].center</td><td>object</td><td>location object</td></tr>
+<tr><td>zone[n].center.lat</td><td>double</td><td>Coverage center latitude </td></tr>
+<tr><td>zone[n].center.lng</td><td>double</td><td>Coverage center longitude </td></tr>
 <tr><td>zone[n].radius</td><td>double</td><td>Coverage radius in km </td></tr>
 <tr><td>vehicle_types</td><td>list</td><td>Filter -- Vehicle type identifier (optional)</td></tr>
 </tr>
@@ -69,9 +69,9 @@ If successful, this method returns a response body with the following structure:
  <tr><td>fleets[n].fleet_ID</td><td>string</td><td>Fleet unique identifier</td></tr>
  <tr><td>fleets[n].fleet_name</td><td>string</td><td>Fleet name</td></tr>
  <tr><td>fleets[n].zone</td><td>list</td><td>Zone objects list</td></tr>
- <tr><td>fleets[n].zone[n].location</td><td>object</td><td>Zone location object</td></tr>
- <tr><td>fleets[n].zone[n].location.lat</td><td>double</td><td>Coverage latitude</td></tr>
- <tr><td>fleets[n].zone[n].location.lng</td><td>double</td><td>Coverage longitude</td></tr>
+ <tr><td>fleets[n].zone[n].center</td><td>object</td><td>Zone location object</td></tr>
+ <tr><td>fleets[n].zone[n].center.lat</td><td>double</td><td>Coverage latitude</td></tr>
+ <tr><td>fleets[n].zone[n].center.lng</td><td>double</td><td>Coverage longitude</td></tr>
  <tr><td>fleets[n].zone[n].radius</td><td>double</td><td>Coverage radius in km</td></tr>
  <tr><td>fleets[n].vehicle_types</td><td>list</td><td>Vehicle type objects list</td></tr>
 </table>
