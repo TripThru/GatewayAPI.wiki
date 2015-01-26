@@ -52,7 +52,7 @@ If successful, this method returns a response body with the following structure:
 ```json
 {
 	"result": "OK",
-	"result_code": 200,
+	"resultCode": 100,
 	"status": "dispatched",
 	"fleet": 
 	{
