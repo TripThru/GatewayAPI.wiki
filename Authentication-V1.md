@@ -64,7 +64,7 @@ A JSON data will be returned like below:
 
 ```json
 {
- "refresh_token": "PCLXSFJEsV9USwGs7xDNP5Sb5nJmkzFt"
+ "refresh_token": "PCLXSFJEsV9USwGs7xDNP5Sb5nJmkzFt",
  "access_token": "50dd7398b6c121557a000007",
  "token_type": "Bearer",
  "expires_in": 1247072,
