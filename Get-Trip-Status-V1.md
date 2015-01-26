@@ -1,12 +1,12 @@
 ### GET /tripstatus/{tripID}
 
-Returns the current trip status, and driver status (including location tracking) of a given trip.  Note that not all partners will fully support tracking so the response fields are all optional.  They will be supplied by the network / fleet to the degree that the network / fleet supports tracking.
+Returns the current trip status, and driver status (including location tracking) of a given trip.  Note that not all networks will fully support tracking so the response fields are all optional.  They will be supplied by the network / fleet to the degree that the network / fleet supports tracking.
 
 #### Parameters
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>access_token</td><td>string</td><td>Required access token</td></tr>
+ <tr><td>token</td><td>string</td><td>Required access token</td></tr>
 </table>
 
 #### Request body
