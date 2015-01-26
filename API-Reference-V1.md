@@ -2,26 +2,9 @@
 
 **Temporary Note:** this is the official documentation about the Gateway API version 1 and it is still under writing mode.
 
-Root URL for this API is /gateway/v1/ (version can be changed later, but now it's v1)
-
 ## Getting access
 
-This API follows OAuth2.0 to give controlled access for partnered dispatch systems on behalf of TripThru. Read [Authentication](Authentication V1) for details.
-
-**Important!** To obtain an Authorization Code from the API do HTTP request with the following parameters:
-
-Do request of GET method if you want login form to be returned; do POST request otherwise (to be used with response_format="json" or grant_type="anonymous")
-
-<table>
-  <tr><th>Parameter</th><th>Value/type</th></tr>
-  <tr><td>key</td><td>Gateway API key</td></tr>
-  <tr><td>response_type</td><td>"code"</td></tr>
-  <tr><td>client_id</td><td>the Client ID given by TripThru support</td></tr>
-  <tr><td>redirect_uri</td><td>Optional URL for redirection</td></tr>
-  <tr><td>scope</td><td>Empty</td></tr>
-  <tr><td>response_format</td><td>Use "json" if you want to retrieve auth code as JSON and skip "Allow - Deny" screen. Omit otherwise</td></tr>
-  <tr><td>grant_type</td><td>Use "anonymous" if you want to do anonymous call. Can be omitted. Default value is "user"</td></tr>
-</table>
+Once we register with us we will provide you with an access token that follows OAuth2.0 to give controlled access for partnered dispatch systems on behalf of TripThru. Read [Authentication](Authentication V1) for details.
 
 ## Methods
 
@@ -29,13 +12,12 @@ Do request of GET method if you want login form to be returned; do POST request 
 * [Get API info](Get API Info V1)
 * [Get partner info](Get Partner Info V1)
 * [Quote trip](Quote Trip V1)
+* [Get quote](Get Quote v1)
+* [Update quote](Update Quote v1)
 * [Dispatch trip](Dispatch trip V1)
+* [Dispatch trip](Get trip V1)
 * [Get trip status](Get Trip Status V1)
 * [Update trip status](Update Trip Status V1)
-* [Rate trip](Rate Trip V1)
-* [Send trip SMS](Send Trip SMS V1)
-* [Send trip receipt](Send Trip Receipt V1)
-* [Verify access token](Verify Access Token V1)
 
 
 ## General definitions
