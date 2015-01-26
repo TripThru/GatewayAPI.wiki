@@ -9,7 +9,7 @@
 
 ### GET /network
 
-Returns all fleet that are partnered with TripThru.
+This method is used by TripThru to get update the required information of a network.
 
 #### Parameters  
 
