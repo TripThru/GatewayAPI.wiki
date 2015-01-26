@@ -44,11 +44,13 @@ If successful, this method returns a response body with the following structure:
 
 ```json
 {
+    "network": {
+        "id": "azzdflkd",
+        "name": "Mobile Knowledge"
+    },
     "fleets": [{
-        "partner_ID": "abkdiekd",
-        "partner_name": "T Dispatch",
-        "fleet_ID": "11lk34",
-        "fleet_name": "Yellow Cab",
+        "id": "11lk34",
+        "name": "Yellow Cab",
         "zone": [{
           "location"; {
               "lat": 52.12588,
@@ -57,10 +59,8 @@ If successful, this method returns a response body with the following structure:
           "radius": 200.0 }],
         "vehicle_types": ["compact", "sedan"]
     }, {
-        "partner_ID": "azzdflkd",
-        "partner_name": "Mobile Knowledge",
-        "fleet_ID": "11lk34",
-        "fleet_name": "Luxor Cab",
+        "id": "11lk34",
+        "name": "Luxor Cab",
         "zone": [{
           "location": {
                "lat": 22.12588,
@@ -69,7 +69,7 @@ If successful, this method returns a response body with the following structure:
           "radius": 100.0 }],
         "vehicle_types": ["compact", "sedan"]
     }],
-    "result_code": 200,
+    "resultCode": 200,
     "result": "OK"
 }
 ```
