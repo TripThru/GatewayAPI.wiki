@@ -8,7 +8,7 @@ Once we register with us we will provide you with an access token that follows O
 
 ## Methods
 
-* [Register partner](Register Partner V1)
+* [Set network information](Set network information V1)
 * [Get API info](Get API Info V1)
 * [Get partner info](Get Partner Info V1)
 * [Quote trip](Quote Trip V1)
