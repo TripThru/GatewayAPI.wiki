@@ -2,12 +2,12 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>POST /quote</td><td>Gets a list of quotes for trip.</td></tr>
+ <tr><td>get</td><td>POST /quote/{quoteId}</td><td>Gets a list of quotes for trip.</td></tr>
 </table>
 
 ## Details
 
-### GET /quote
+### POST /quote/{quoteId}
 
 Requests a list of quotes (price, ETA, vehicle types, etc.)   This method may be called before dispatching.  It determines availability, price, and many other things.  Use in conjunction with max_quotes parameter, this method also serves to find "best" networks / fleets / drivers. Likewise, it up to the integrated partners do the same (within their network or fleet -- to the degree that they want to), when they receive a "Get Trip Quotes" request from TripThru.  Also note, that price, duration, and distance, can only be included in the response if the drop-off location has been given.
 
