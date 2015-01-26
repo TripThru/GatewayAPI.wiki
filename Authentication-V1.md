@@ -8,7 +8,7 @@ An application must be manually registered in our system by our support team.
 
 ### 2. Obtain the API Key
 
-This will be supplied in your account setting at www.tripthru.com
+This will be supplied in your account settings at www.tripthru.com
 
 Once the application has the unique API Key, it is able to request authorization, doing a POST HTTP request to the Auth URI: http://api.tripthru.com/oauth2/auth with the following parameters:
 
