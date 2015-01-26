@@ -28,7 +28,7 @@ It always returns a JSON object like below:
 
 ```json
 { 
-  "resultCode" : 200,
+  "resultCode" : 100,
   "authorized" : true,
 }
 ```
