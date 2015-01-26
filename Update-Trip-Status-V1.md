@@ -36,7 +36,8 @@ Updates the trip status information, including driver's tracking information.
 #### Request body example
 
 ```json
-{"status": "enroute",
+{
+ "status": "enroute",
  "eta": "2015-01-26T14:07:41.363Z",
  "driver": {
         "id": "Johnny Sanchez 229",
