@@ -38,7 +38,6 @@ Note: for networks that fully support quoting, the quoteId can serve as a sort o
 <tr><td>paymentMethod</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
 <tr><td>vehicleType</td><td>string</td><td>Vehicle type identifier (optional)</td></tr>
 <tr><td>maxPrice</td><td>double</td><td>Max price (optional)</td></tr>
-<tr><td>minRating</td><td>int</td><td>Min rating (optional)</td></tr>
 </tr>
 
 </table>
