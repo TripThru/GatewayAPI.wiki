@@ -15,6 +15,17 @@ Registers the partner WebHook callback URL.  This is how TripThru knows about a 
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
  <tr><td>name</td><td>string</td><td>Network name</td></tr>
  <tr><td>callbackUrl</td><td>string</td><td>WebHook callback URL</td></tr>
+ <tr><td>fleets</td><td>list</td><td>Fleet objects list</td></tr>
+ <tr><td>fleets[n]</td><td>object</td><td>Fleet objects</td></tr>
+ <tr><td>fleets[n].networkId</td><td>string</td><td>Partner unique identifier (assigned by TripThru)</td></tr>
+ <tr><td>fleets[n].id</td><td>string</td><td>Fleet unique identifier</td></tr>
+ <tr><td>fleets[n].name</td><td>string</td><td>Fleet name</td></tr>
+ <tr><td>fleets[n].coverage</td><td>list</td><td>Zone objects list</td></tr>
+ <tr><td>fleets[n].coverage[n].center</td><td>object</td><td>Zone location object</td></tr>
+ <tr><td>fleets[n].coverage[n].center.lat</td><td>double</td><td>Coverage latitude</td></tr>
+ <tr><td>fleets[n].coverage[n].center.lng</td><td>double</td><td>Coverage longitude</td></tr>
+ <tr><td>fleets[n].coverage[n].radius</td><td>double</td><td>Coverage radius in km</td></tr>
+ <tr><td>fleets[n].vehicleTypes</td><td>list</td><td>Vehicle type objects list</td></tr>
 </table>
 
 #### Request body example
