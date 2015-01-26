@@ -52,7 +52,7 @@ If successful, this method returns a response body with the following structure:
         "id": "11lk34",
         "name": "Yellow Cab",
         "zone": [{
-          "location"; {
+          "location": {
               "lat": 52.12588,
               "lng": 11.61150
           },
