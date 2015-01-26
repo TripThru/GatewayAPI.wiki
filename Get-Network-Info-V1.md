@@ -25,7 +25,7 @@ If successful, this method returns a response body with the following structure:
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
- <tr><td>resultCode</td><td>200</td><td></td></tr>
+ <tr><td>resultCode</td><td>100</td><td></td></tr>
  <tr><td>fleets</td><td>list</td><td>Fleet objects list</td></tr>
  <tr><td>fleets[n]</td><td>object</td><td>Fleet objects</td></tr>
  <tr><td>fleets[n].partner_ID</td><td>string</td><td>Partner unique identifier (assigned by TripThru)</td></tr>
