@@ -1,12 +1,12 @@
-### POST /trip/{tripID}/status
+### POST /tripstatus/{tripID}
 
-Updates the trip status information
+Updates the trip status information, including driver's tracking information.
 
 #### Parameters
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>access_token</td><td>string</td><td>Required OAuth2.0 access token</td></tr>
+ <tr><td>token</td><td>string</td><td>Required access token</td></tr>
 </table>
 
 #### Request body
@@ -15,7 +15,7 @@ Updates the trip status information
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
  <tr><td>status</td><td>string</td><td>
 <ul>
- <li>confirmed</li>
+ <li>queued</li>
  <li>completed</li>
  <li>rejected</li>
  <li>enroute</li>
@@ -23,6 +23,7 @@ Updates the trip status information
  <li>droppedoff</li>
  <li>cancelled</li>
 </ul>
+<tr><td>ETA</td><td>string</td><td>
 </table>
 
 #### Request body example
