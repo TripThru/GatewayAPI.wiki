@@ -69,7 +69,7 @@ If successful, this method returns a response body with the following structure:
           "radius": 100.0 }],
         "vehicle_types": ["compact", "sedan"]
     }],
-    "resultCode": 200,
+    "resultCode": 100,
     "result": "OK"
 }
 ```
