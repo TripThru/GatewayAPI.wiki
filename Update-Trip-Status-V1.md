@@ -23,13 +23,30 @@ Updates the trip status information, including driver's tracking information.
  <li>droppedoff</li>
  <li>cancelled</li>
 </ul>
-<tr><td>ETA</td><td>string</td><td>
+</td>
+<tr><td>eta</td><td>timestamp</td><td>ETA of driver to pickup</td>
+<tr><td>driver</td><td>object</td><td>Driver object (if available)</td>
+<tr><td>driver.id</td><td>object</td><td>Driver unique identifier</td>
+<tr><td>driver.name</td><td>object</td><td>Driver name</td>
+<tr><td>driver.location</td><td>object</td><td>Driver current location</td>
+<tr><td>driver.location.lat</td><td>object</td><td>Driver current location's latitude</td>
+<tr><td>driver.location.lng</td><td>object</td><td>Driver current location's longitude</td>
 </table>
 
 #### Request body example
 
 ```json
-{"status": "enroute"}
+{"status": "enroute",
+ "eta": "2015-01-26T14:07:41.363Z",
+ "driver": {
+        "id": "Johnny Sanchez 229",
+        "name": "Johnny Sanchez 229",
+        "location": {
+            "lat": 37.979,
+            "lng": 23.73153
+        }
+ }
+}
 ```
 
 #### Response
@@ -39,7 +56,7 @@ If successful, this method returns a response body with the following structure:
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
- <tr><td>result_code</td><td>200</td><td></td></tr>
+ <tr><td>resultCode</td><td>100</td><td></td></tr>
 </table>
 
 #### Response example
@@ -47,6 +64,6 @@ If successful, this method returns a response body with the following structure:
 ```json
 {
  "result": "OK", 
- "result_code": 200
+ "resultCode": 200
 }
 ```
