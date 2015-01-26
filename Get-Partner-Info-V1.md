@@ -2,57 +2,21 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>GET /PartnerInfo</td><td>Gets a list of all networks / fleets that TripThru is partnered with, and their coverage areas</td></tr>
+ <tr><td>get</td><td>GET /network</td><td>Get a network's information</td></tr>
 </table>
 
 ## Details
 
-### GET /PartnerInfo
+### GET /network
 
-Gets a list of all fleets that meet the filter criteria. If there is no filter defined, then it returns all fleet that are partnered with TripThru.   TripThru will use this method to populate its coverage map.
-
-### Visibility
-
-Can be called anonymously.
+Returns all fleet that are partnered with TripThru.
 
 #### Parameters  
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>access_token</td><td>string</td><td>Required OAuth2.0 access token</td></tr>
+ <tr><td>token</td><td>string</td><td>Required access token</td></tr>
 </table>
-
-#### Request body
-
-<table>
-<tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
-<tr><td>zone</td><td>list</td><td>Filter -- zone object list (optional)</td></tr>
-<tr><td>zone[n].center</td><td>object</td><td>location object</td></tr>
-<tr><td>zone[n].center.lat</td><td>double</td><td>Coverage center latitude </td></tr>
-<tr><td>zone[n].center.lng</td><td>double</td><td>Coverage center longitude </td></tr>
-<tr><td>zone[n].radius</td><td>double</td><td>Coverage radius in km </td></tr>
-<tr><td>vehicle_types</td><td>list</td><td>Filter -- Vehicle type identifier (optional)</td></tr>
-</tr>
-
-</table>
-
-#### Request body example
-
-```json
-{
-    "zone": {
-        "location": {
-            "lat": 52.12588,
-            "lng": 11.61150
-        },
-        "radius": 200.0
-    },
-    "vehicle_types": [
-        "compact",
-        "sedan"
-    ]
-}
-```
 
 #### Response
 
@@ -61,7 +25,7 @@ If successful, this method returns a response body with the following structure:
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
- <tr><td>result_code</td><td>200</td><td></td></tr>
+ <tr><td>resultCode</td><td>200</td><td></td></tr>
  <tr><td>fleets</td><td>list</td><td>Fleet objects list</td></tr>
  <tr><td>fleets[n]</td><td>object</td><td>Fleet objects</td></tr>
  <tr><td>fleets[n].partner_ID</td><td>string</td><td>Partner unique identifier (assigned by TripThru)</td></tr>
