@@ -8,9 +8,8 @@ Once we register with us we will provide you with an access token that follows O
 
 ## Methods
 
-* [Set network information](Set network information V1)
-* [Get API info](Get API Info V1)
-* [Get partner info](Get Partner Info V1)
+* [Set Network Info](Set Network Info V1)
+* [Get Network Info](Get Network Info V1)
 * [Quote trip](Quote Trip V1)
 * [Get quote](Get Quote v1)
 * [Update quote](Update Quote v1)
