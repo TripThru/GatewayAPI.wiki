@@ -18,7 +18,7 @@ Returns list of nearby drivers.
  <tr><td>access_token</td><td>string</td><td>Required access token</td></tr>
 </table>
 
-#### Request body
+#### Request parameters
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
