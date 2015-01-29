@@ -16,7 +16,7 @@ Once we register with us we will provide you with an access token that follows O
 * [Dispatch trip](Dispatch trip V1)
 * [Get trip status](Get Trip Status V1)
 * [Update trip status](Update Trip Status V1)
-
+* [Get drivers](Get drivers V1)
 
 ## General definitions
 
