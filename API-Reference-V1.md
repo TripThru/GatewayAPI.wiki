@@ -17,6 +17,8 @@ Once we register with us we will provide you with an access token that follows O
 * [Get trip status](Get Trip Status V1)
 * [Update trip status](Update Trip Status V1)
 * [Get drivers](Get drivers V1)
+* [Create payment transaction](Create payment transaction V1)
+* [Confirm payment transaction](Confirm payment transaction V1)
 
 ## General definitions
 
