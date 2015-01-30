@@ -22,7 +22,7 @@ After trip reaches status complete the servicing partner must post a payment tra
 ```json
 {
     "id": "12@tripthru.com",
-    "float": 12.05
+    "fare": 12.05
 }
 ```
 
