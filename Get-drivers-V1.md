@@ -2,14 +2,14 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>list</td><td>GET /drivers</td><td>Returns list of nearby drivers.</td></tr>
+ <tr><td>list</td><td>GET /drivers</td><td>Returns list of nearby drivers of networks you are partnered with.</td></tr>
 </table>
 
 ## Details
 
 ### GET /drivers
 
-Returns list of nearby drivers.
+Returns list of nearby drivers of networks you are partnered with.
 
 #### Parameters
 
@@ -26,7 +26,7 @@ Returns list of nearby drivers.
  <tr><td>location</td><td>object</td><td>Search location</td></tr>
  <tr><td>location.lat</td><td>float</td><td>Search location's latitude</td></tr>
  <tr><td>location.lng</td><td>float</td><td>Search location's longitude</td></tr>
- <tr><td>radius</td><td>float</td><td>Optional. Search radius in km. Default value is 0.1<default_value></td>
+ <tr><td>radius</td><td>float</td><td>Optional. Search radius in km. Default value is 0.1<default_value>
 </tr>
 </table>
 
