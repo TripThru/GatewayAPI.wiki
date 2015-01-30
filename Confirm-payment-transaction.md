@@ -1,0 +1,47 @@
+### PUT /payment
+
+Confirmation of payment transaction, including optional tip decided by the passenger.
+
+#### Parameters
+
+<table>
+ <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
+ <tr><td>token</td><td>string</td><td>Required access token</td></tr>
+</table>
+
+#### Request body
+
+<table>
+ <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
+ <tr><td>id</td><td>string</td><td>Trip id of payment</td></tr>
+ <tr><td>confirmation</td><td>bool</td><td>Boolean value to indicate if passenger confirmed the payment</td></tr>
+ <tr><td>tip</td><td>float</td><td>Optional. Tip amount decided by passenger.</td></tr>
+</table>
+
+#### Request body example
+
+```json
+{
+    "id": "12@tripthru.com",
+    "confirmation": true,
+    "tip": 1.00
+}
+```
+
+#### Response
+
+If successful, this method returns a response body with the following structure:
+
+<table>
+ <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
+ <tr><td>result</td><td>"OK"</td><td></td></tr>
+ <tr><td>resultCode</td><td>100</td><td></td></tr>
+</table>
+#### Response example
+
+```json
+{
+ "result": "OK",
+ "resultCode": 100
+}
+```
