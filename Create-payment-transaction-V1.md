@@ -2,6 +2,13 @@
 
 After trip reaches status complete the servicing partner must post a payment transaction which will be forwarded to the passenger for confirmation.
 
+## Resource Types
+
+<table>
+ <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
+ <tr><td>post</td><td>POST /payment/{tripId}</td><td>Confirm payment.</td></tr>
+</table>
+
 #### Parameters
 
 <table>
@@ -13,7 +20,6 @@ After trip reaches status complete the servicing partner must post a payment tra
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>id</td><td>string</td><td>Trip id of payment</td></tr>
  <tr><td>fare</td><td>float</td><td>Payment amount to be confirmed by passenger</td></tr>
 </table>
 
