@@ -1,13 +1,15 @@
-### POST /trip
-
-Dispatches a trip to a fleet.  This method can be used in conjunction with "Get Trip Quotes", or without it.
-
 ## Resource Types
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
  <tr><td>post</td><td>POST /trip/{tripId}</td><td>Request dispatch.</td></tr>
 </table>
+
+## Details
+
+### POST /trip
+
+Dispatches a trip to a fleet.  This method can be used in conjunction with "Get Trip Quotes", or without it.
 
 #### Parameters
 
