@@ -7,7 +7,7 @@
 
 ## Details
 
-### POST /payment
+### POST /payment/{tripId}
 
 After trip reaches status complete the servicing partner must post a payment transaction which will be forwarded to the passenger for confirmation.
 
