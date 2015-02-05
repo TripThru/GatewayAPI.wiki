@@ -7,7 +7,7 @@
 
 ## Details
 
-### PUT /payment
+### PUT /payment/{tripId}
 
 Confirmation of payment transaction, including optional tip decided by the passenger.
 
