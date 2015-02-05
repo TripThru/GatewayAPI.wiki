@@ -7,7 +7,7 @@
 
 ## Details
 
-### GET /tripstatus
+### GET /tripstatus/{tripId}
 
 Returns the current trip status, and driver status (including location tracking) of a given trip.  Note that not all networks will fully support tracking so the response fields are all optional.  They will be supplied by the network / fleet to the degree that the network / fleet supports tracking.
 
