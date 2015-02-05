@@ -1,6 +1,6 @@
 ### POST /network
 
-Registers the partner WebHook callback URL.  This is how TripThru knows about a new network.  Since all networks support the "Get network info" API call, it is through that method that the network details are revealed.
+Registers the partner WebHook callback URL if chosen interface is RESTful.  This is how TripThru knows about a new network's information.  Since all networks support the "Get network info" API call, it is through that method that the network details are revealed.
 
 #### Parameters
 
@@ -15,7 +15,7 @@ Registers the partner WebHook callback URL.  This is how TripThru knows about a 
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
  <tr><td>id</td><td>string</td><td>Network id</td></tr>
  <tr><td>name</td><td>string</td><td>Network name</td></tr>
- <tr><td>callbackUrl</td><td>string</td><td>WebHook callback URL</td></tr>
+ <tr><td>callbackUrl</td><td>string</td><td>WebHook callback URL (only of for RESTful)</td></tr>
  <tr><td>fleets[n]</td><td>object</td><td>Fleet objects</td></tr>
  <tr><td>fleets[n].id</td><td>string</td><td>Fleet unique identifier</td></tr>
  <tr><td>fleets[n].name</td><td>string</td><td>Fleet name</td></tr>
