@@ -2,7 +2,7 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>GET /network</td><td>Get a network's information</td></tr>
+ <tr><td>get</td><td>GET /network/{id}</td><td>Get a network's information</td></tr>
 </table>
 
 ## Details
