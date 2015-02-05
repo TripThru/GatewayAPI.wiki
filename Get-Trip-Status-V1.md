@@ -1,13 +1,15 @@
-### GET /tripstatus
-
-Returns the current trip status, and driver status (including location tracking) of a given trip.  Note that not all networks will fully support tracking so the response fields are all optional.  They will be supplied by the network / fleet to the degree that the network / fleet supports tracking.
-
 ## Resource Types
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
  <tr><td>get</td><td>GET /tripstatus/{tripId}</td><td>Get trip's current status.</td></tr>
 </table>
+
+## Details
+
+### GET /tripstatus
+
+Returns the current trip status, and driver status (including location tracking) of a given trip.  Note that not all networks will fully support tracking so the response fields are all optional.  They will be supplied by the network / fleet to the degree that the network / fleet supports tracking.
 
 #### Parameters
 
