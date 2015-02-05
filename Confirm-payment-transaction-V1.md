@@ -2,6 +2,13 @@
 
 Confirmation of payment transaction, including optional tip decided by the passenger.
 
+## Resource Types
+
+<table>
+ <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
+ <tr><td>put</td><td>PUT /payment/{tripId}</td><td>Confirmation of payment transaction.</td></tr>
+</table>
+
 #### Parameters
 
 <table>
@@ -13,7 +20,6 @@ Confirmation of payment transaction, including optional tip decided by the passe
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>id</td><td>string</td><td>Trip id of payment</td></tr>
  <tr><td>confirmation</td><td>bool</td><td>Boolean value to indicate if passenger confirmed the payment</td></tr>
  <tr><td>tip</td><td>float</td><td>Optional. Tip amount decided by passenger.</td></tr>
 </table>
