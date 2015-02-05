@@ -1,4 +1,13 @@
-### POST /network
+## Resource Types
+
+<table>
+ <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
+ <tr><td>post</td><td>POST /network/{id}</td><td>Set network's information.</td></tr>
+</table>
+
+## Details
+
+### POST /network/{id}
 
 Registers the partner WebHook callback URL if chosen interface is RESTful.  This is how TripThru knows about a new network's information.  Since all networks support the "Get network info" API call, it is through that method that the network details are revealed.
 
