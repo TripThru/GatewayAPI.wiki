@@ -7,7 +7,7 @@
 
 ## Details
 
-### POST /trip
+### POST /trip/{id}
 
 Dispatches a trip to a fleet.  This method can be used in conjunction with "Get Trip Quotes", or without it.
 
