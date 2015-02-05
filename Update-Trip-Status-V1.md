@@ -1,4 +1,13 @@
-### POST /tripstatus/{tripID}
+## Resource Types
+
+<table>
+ <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
+ <tr><td>post</td><td>POST /tripstatus/{tripId}</td><td>Updates the trip status information.</td></tr>
+</table>
+
+## Details
+
+### POST /tripstatus/{tripId}
 
 Updates the trip status information, including driver's tracking information.
 
