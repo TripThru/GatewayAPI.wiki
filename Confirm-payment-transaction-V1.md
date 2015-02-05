@@ -1,13 +1,15 @@
-### PUT /payment
-
-Confirmation of payment transaction, including optional tip decided by the passenger.
-
 ## Resource Types
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
  <tr><td>put</td><td>PUT /payment/{tripId}</td><td>Confirmation of payment transaction.</td></tr>
 </table>
+
+## Details
+
+### PUT /payment
+
+Confirmation of payment transaction, including optional tip decided by the passenger.
 
 #### Parameters
 
