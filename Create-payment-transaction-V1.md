@@ -1,13 +1,15 @@
-### POST /payment
-
-After trip reaches status complete the servicing partner must post a payment transaction which will be forwarded to the passenger for confirmation.
-
 ## Resource Types
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
  <tr><td>post</td><td>POST /payment/{tripId}</td><td>Confirm payment.</td></tr>
 </table>
+
+## Details
+
+### POST /payment
+
+After trip reaches status complete the servicing partner must post a payment transaction which will be forwarded to the passenger for confirmation.
 
 #### Parameters
 
