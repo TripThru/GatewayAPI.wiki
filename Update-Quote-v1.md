@@ -2,7 +2,7 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>PUT /quote/{quoteId}</td><td>Response to an asynchronous POST /quote request.</td></tr>
+ <tr><td>put</td><td>PUT /quote/{quoteId}</td><td>Response to an asynchronous POST /quote request.</td></tr>
 </table>
 
 ## Details
