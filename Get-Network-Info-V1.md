@@ -32,11 +32,11 @@ If successful, this method returns a response body with the following structure:
  <tr><td>fleets[n].partner_name</td><td>string</td><td>Partner name</td></tr>
  <tr><td>fleets[n].fleet_ID</td><td>string</td><td>Fleet unique identifier</td></tr>
  <tr><td>fleets[n].fleet_name</td><td>string</td><td>Fleet name</td></tr>
- <tr><td>fleets[n].zone</td><td>list</td><td>Zone objects list</td></tr>
- <tr><td>fleets[n].zone[n].center</td><td>object</td><td>Zone location object</td></tr>
- <tr><td>fleets[n].zone[n].center.lat</td><td>double</td><td>Coverage latitude</td></tr>
- <tr><td>fleets[n].zone[n].center.lng</td><td>double</td><td>Coverage longitude</td></tr>
- <tr><td>fleets[n].zone[n].radius</td><td>double</td><td>Coverage radius in km</td></tr>
+ <tr><td>fleets[n].coverage</td><td>list</td><td>Zone objects list</td></tr>
+ <tr><td>fleets[n].coverage[n].center</td><td>object</td><td>Zone location object</td></tr>
+ <tr><td>fleets[n].coverage[n].center.lat</td><td>double</td><td>Coverage latitude</td></tr>
+ <tr><td>fleets[n].coverage[n].center.lng</td><td>double</td><td>Coverage longitude</td></tr>
+ <tr><td>fleets[n].coverage[n].radius</td><td>double</td><td>Coverage radius in km</td></tr>
  <tr><td>fleets[n].vehicle_types</td><td>list</td><td>Vehicle type objects list</td></tr>
 </table>
 
