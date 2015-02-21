@@ -23,6 +23,7 @@ After trip reaches status complete the servicing partner must post a payment tra
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
  <tr><td>fare</td><td>float</td><td>Payment amount to be confirmed by passenger</td></tr>
+ <tr><td>fare</td><td>string</td><td>Currency code</td></tr>
 </table>
 
 #### Request body example
