@@ -25,7 +25,6 @@ After receiving a POST /quote, a PUT /quote must follow once the quote informati
  <tr><td>count</td><td>integer</td><td>The number of quotes in the list</td></tr>
  <tr><td>quotes</td><td>list</td><td>Quote objects list</td></tr>
  <tr><td>quotes[n]</td><td>object</td><td>Quote objects</td></tr>
- <tr><td>quotes[n].quoteId</td><td>string</td><td>Quote unique identifier</td></tr>
  <tr><td>quotes[n].network</td><td>object</td><td>Network</td></tr>
  <tr><td>quotes[n].network.id</td><td>string</td><td>Network unique identifier</td></tr>
  <tr><td>quotes[n].network.name</td><td>string</td><td>Network name</td></tr>
