@@ -64,22 +64,16 @@ If successful, this method returns a response body with the following structure:
 {
 	"result": "OK",
 	"resultCode": 100,
-	"status": "dispatched",
-	"fleet": 
-	{
-		"ID": "503341000610",
-		"name": "Yellow Cab"
-	},
-	"driver": 
-	{
-		"ID": "505978567c33341000610",
-		"name": "Daniel",
-		"location": 
-		{
-			"lat": 51.812321,
-			"lng": 0.123843,
-			"last_update": "2013-01-18T09:49:57Z"
-		}
-	}
+	"status": "enroute",
+	"eta": "2015-01-26T14:07:41.363Z",
+	"driver": {
+        	"id": "45399",
+        	"name": "Johnny",
+        	"local_id": "en_US",
+        	"location": {
+            		"lat": 37.979,
+            		"lng": 23.73153
+        	}
+ 	}
 }
 ```
