@@ -25,15 +25,15 @@ Registers the partner WebHook callback URL if chosen interface is RESTful.  This
  <tr><td>id</td><td>string</td><td>Network id</td></tr>
  <tr><td>name</td><td>string</td><td>Network name</td></tr>
  <tr><td>callbackUrl</td><td>string</td><td>WebHook callback URL (only of for RESTful)</td></tr>
- <tr><td>fleets[n]</td><td>object</td><td>Fleet objects</td></tr>
- <tr><td>fleets[n].id</td><td>string</td><td>Fleet unique identifier</td></tr>
- <tr><td>fleets[n].name</td><td>string</td><td>Fleet name</td></tr>
- <tr><td>fleets[n].coverage</td><td>list</td><td>Zone objects list</td></tr>
- <tr><td>fleets[n].coverage[n].center</td><td>object</td><td>Zone location object</td></tr>
- <tr><td>fleets[n].coverage[n].center.lat</td><td>double</td><td>Coverage latitude</td></tr>
- <tr><td>fleets[n].coverage[n].center.lng</td><td>double</td><td>Coverage longitude</td></tr>
- <tr><td>fleets[n].coverage[n].radius</td><td>double</td><td>Coverage radius in km</td></tr>
- <tr><td>fleets[n].vehicleTypes</td><td>list</td><td>Vehicle type objects list</td></tr>
+ <tr><td>products[n]</td><td>object</td><td>Product objects</td></tr>
+ <tr><td>products[n].id</td><td>string</td><td>Product unique identifier</td></tr>
+ <tr><td>products[n].name</td><td>string</td><td>Product display name</td></tr>
+ <tr><td>products[n].image_URL</td><td>string</td><td>URL of image</td></tr>
+ <tr><td>products[n].coverage</td><td>list</td><td>Zone objects list</td></tr>
+ <tr><td>products[n].coverage[n].center</td><td>object</td><td>Zone location object</td></tr>
+ <tr><td>products[n].coverage[n].center.lat</td><td>double</td><td>Coverage latitude</td></tr>
+ <tr><td>products[n].coverage[n].center.lng</td><td>double</td><td>Coverage longitude</td></tr>
+ <tr><td>products[n].coverage[n].radius</td><td>double</td><td>Coverage radius in km</td></tr>
 </table>
 
 #### Request body example
