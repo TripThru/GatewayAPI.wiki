@@ -26,6 +26,7 @@ If successful, this method returns a response body with the following structure:
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
  <tr><td>resultCode</td><td>100</td><td></td></tr>
+ <tr><td>name</td><td>string</td><td>Network name</td></tr>
  <tr><td>products</td><td>list</td><td>Product objects list</td></tr>
  <tr><td>products[n]</td><td>object</td><td>Product object</td></tr>
  <tr><td>products[n].id</td><td>string</td><td>Product unique identifier</td></tr>
@@ -47,30 +48,25 @@ If successful, this method returns a response body with the following structure:
 
 ```json
 {
-    "network": {
-        "id": "azzdflkd",
-        "name": "Mobile Knowledge"
-    },
-    "fleets": [{
+    "name": "GrabTaxi",
+    "product": [{
         "id": "11lk34",
-        "name": "Yellow Cab",
+        "name": "Taxi",
         "zone": [{
           "location": {
               "lat": 52.12588,
               "lng": 11.61150
           },
           "radius": 200.0 }],
-        "vehicle_types": ["compact", "sedan"]
     }, {
         "id": "11lk34",
-        "name": "Luxor Cab",
+        "name": "Blackcar",
         "zone": [{
           "location": {
                "lat": 22.12588,
               "lng": 11.61150
           },
           "radius": 100.0 }],
-        "vehicle_types": ["compact", "sedan"]
     }],
     "resultCode": 100,
     "result": "OK"
