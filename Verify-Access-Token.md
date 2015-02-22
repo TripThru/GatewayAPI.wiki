@@ -2,7 +2,7 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>post</td><td>POST /verify-access-token</td><td>Returns True if token and id are authorized.</td></tr>
+ <tr><td>post</td><td>POST /verify_access_token</td><td>Returns True if token and id are authorized.</td></tr>
 </table>
 
 ## Details
@@ -28,7 +28,7 @@ It always returns a JSON object like below:
 
 ```json
 { 
-  "resultCode" : 100,
+  "result_code" : 200,
   "authorized" : true,
 }
 ```
