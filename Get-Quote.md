@@ -113,6 +113,8 @@ If successful, this method returns a response body with the following structure.
             "duration": "875",
             "distance": "5.5"
         }
-    ]
+    ],
+    "result": "OK",
+    "result_code": 100
 }
 ```
