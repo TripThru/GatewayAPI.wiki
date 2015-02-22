@@ -64,8 +64,8 @@ If successful, this method returns a response body with the following structure:
 ```json
 {
 	"result": "OK",
-	"result_code": 100,
-	"status": "enroute",
+	"result_code": 200,
+	"status": "en_route",
 	"eta": "2015-01-26T14:07:41.363Z",
 	"driver": {
         	"id": "45399",
