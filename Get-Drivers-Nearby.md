@@ -15,7 +15,7 @@ Returns list of nearby drivers of networks you are partnered with.
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>access_token</td><td>string</td><td>Required access token</td></tr>
+ <tr><td>token</td><td>string</td><td>Required access token</td></tr>
 </table>
 
 #### Request parameters
