@@ -35,8 +35,8 @@ If successful, this method returns a response body with the following structure:
  <li>new</li>
  <li>accepted</li>
  <li>enroute</li>
- <li>pickedup</li>
- <li>droppedoff</li>
+ <li>picked_up</li>
+ <li>dropped_off</li>
  <li>no_show</li>
  <li>completed</li>
  <li>cancelled</li>
