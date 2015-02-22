@@ -2,12 +2,12 @@
 
 <table>
  <tr><th>Method</th><th>Resource path</th><th>Description</th></tr>
- <tr><td>get</td><td>GET /quote/{quoteId}</td><td>Get a quote's current state.</td></tr>
+ <tr><td>get</td><td>GET /quote</td><td>Get a quote's current state.</td></tr>
 </table>
 
 ## Details
 
-### GET /quote/{quoteId}
+### GET /quote
 
 After receiving a POST /quote, you can call GET /quote to receive the current quote state with whatever information is available.
 
@@ -22,7 +22,6 @@ After receiving a POST /quote, you can call GET /quote to receive the current qu
 
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
- <tr><td>quotes[n].quoteId</td><td>string</td><td>Quote unique identifier (optional)</td></tr>
  <tr><td>quotes[n].network</td><td>object</td><td>Network</td></tr>
  <tr><td>quotes[n].network.id</td><td>string</td><td>Network unique identifier</td></tr>
  <tr><td>quotes[n].network.name</td><td>string</td><td>Network name</td></tr>
