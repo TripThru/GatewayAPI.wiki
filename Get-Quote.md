@@ -9,7 +9,7 @@
 
 ### GET /quote
 
-After receiving a POST /quote, you can call GET /quote to receive the current quote state with whatever information is available.
+Requests a list of quotes (price, ETA, products, etc.) This method may be called before dispatching. It determines availability, price, and many other things. 
 
 #### Parameters
 
