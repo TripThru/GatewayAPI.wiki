@@ -30,7 +30,7 @@ Requests a list of quotes (price, ETA, products, etc.) This method may be called
 <tr><td>dropoff_location</td><td>object</td><td>Dropoff location object (optional)</td></tr>
 <tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude (optional)</td></tr>
 <tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude (optional)</td></tr>
-<tr><td>paymentmethod_id</td><td>string</td><td>Can be "account", "cash" or "credit-card"</td></tr>
+<tr><td>payment_method_id</td><td>string</td><td>Can be "account", "cash" or "credit-card"</td></tr>
 <tr><td>product_id</td><td>string</td><td>Optional. Product unique identifier filter</td></tr>
 <tr><td>passengers</td><td>integer</td><td>Number of passengers</td></tr>
 <tr><td>luggage</td><td>integer</td><td>Amount of luggage</td></tr></td></tr>
@@ -54,7 +54,7 @@ Requests a list of quotes (price, ETA, products, etc.) This method may be called
         "lng": 13.378729824
     },
     "pickup_time": "2013-08-21T14:42:46Z",
-    "paymentmethod_code": "account",
+    "payment_method_code": "account",
     "product_id": "taxi",
     "passengers": "2",
     "luggage": "3"
