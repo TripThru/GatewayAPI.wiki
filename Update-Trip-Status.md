@@ -26,9 +26,9 @@ Updates the trip status information, including driver's tracking information.
 <ul>
  <li>new</li>
  <li>accepted</li>
- <li>enroute</li>
- <li>pickedup</li>
- <li>droppedoff</li>
+ <li>en_route</li>
+ <li>picked_up</li>
+ <li>dropped_off</li>
  <li>no_show</li>
  <li>completed</li>
  <li>cancelled</li>
