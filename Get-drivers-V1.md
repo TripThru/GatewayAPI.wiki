@@ -43,6 +43,7 @@ If successful, this method returns a response body with the following structure:
  <tr><td>drivers</td><td>list</td><td>Driver objects list</td></tr>
  <tr><td>drivers[n].lat</td><td>float</td><td>Latitude of driver's current location</td></tr>
  <tr><td>drivers[n].lng</td><td>float</td><td>Longitude of driver's current location</td></tr>
+ <tr><td>drivers[n].service_type</td><td>string</td><td>Type of service offered: Regular / Executive</td></tr>
 </table>
 
 #### Response example
@@ -53,19 +54,23 @@ If successful, this method returns a response body with the following structure:
     "drivers": [
         {
             "lat": "52.12724",
-            "lng": "11.60905"
+            "lng": "11.60905",
+            "service_type": "regular"
         },
         {
             "lat": "52.12588",
-            "lng": "11.61150"
+            "lng": "11.61150",
+            "service_type": "regular"
         },
         {
             "lat": "52.12145",
-            "lng": "11.61194"
+            "lng": "11.61194",
+            "service_type": "regular"
         },
         {
             "lat": "52.12961",
-            "lng": "11.60787"
+            "lng": "11.60787",
+            "service_type": "regular"
         }
     ],
     "result": "OK",
