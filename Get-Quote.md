@@ -79,7 +79,7 @@ If successful, this method returns a response body with the following structure.
  <tr><td>quotes[n].price.low_estimate</td><td>float</td><td>Lower bound on trip fare</td></tr>
  <tr><td>quotes[n].price.high_estimate</td><td>float</td><td>Upper bound on trip fare</td></tr>
  <tr><td>quotes[n].price.currency_code</td><td>float</td><td>Currency code</td></tr>
- <tr><td>quotes[n].eta</td><td>string</td><td>Estimated pickup time (UTC)</td></tr>
+ <tr><td>quotes[n].eta</td><td>timestamp</td><td>Estimated pickup time (UTC)</td></tr>
  <tr><td>quotes[n].distance</td><td>float</td><td>Estimated trip distance (km)</td></tr>
  <tr><td>quotes[n].duration</td><td>float</td><td>Estimated trip duration (seconds)</td></tr>
 </table>
