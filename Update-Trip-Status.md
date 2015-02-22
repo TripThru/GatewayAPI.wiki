@@ -29,6 +29,7 @@ Updates the trip status information, including driver's tracking information.
  <li>enroute</li>
  <li>pickedup</li>
  <li>droppedoff</li>
+ <li>no_show</li>
  <li>completed</li>
  <li>cancelled</li>
  <li>rejected</li>
