@@ -29,7 +29,7 @@ If successful, this method returns a response body with the following structure:
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
- <tr><td>resultCode</td><td>200</td><td></td></tr>
+ <tr><td>result_code</td><td>200</td><td></td></tr>
  <tr><td>status</td><td>string</td><td>
 <ul>
  <li>new</li>
@@ -64,7 +64,7 @@ If successful, this method returns a response body with the following structure:
 ```json
 {
 	"result": "OK",
-	"resultCode": 100,
+	"result_code": 100,
 	"status": "enroute",
 	"eta": "2015-01-26T14:07:41.363Z",
 	"driver": {
