@@ -64,7 +64,6 @@ If successful, this method returns a response body with the following structure.
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
  <tr><td>resultCode</td><td>100</td><td></td></tr>
- <tr><td>state</td><td>string</td><td>State can be inProgress or complete.</td></tr>
  <tr><td>quotes</td><td>list</td><td>Quote objects list</td></tr>
  <tr><td>quotes[n]</td><td>object</td><td>Quote objects</td></tr>
  <tr><td>quotes[n].quoteId</td><td>string</td><td>Quote unique identifier (optional)</td></tr>
@@ -89,7 +88,6 @@ If successful, this method returns a response body with the following structure.
 
 ```json
 {
-    "state": "inProgress",
     "quotes": [
         {
             "network": {
