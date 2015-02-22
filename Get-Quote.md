@@ -65,8 +65,8 @@ If successful, this method returns a response body with the following structure.
                 "name": "GetTaxi"
             },
             "product": {
-                "id": "TaxiJerusalem",
-                "name": "Taxi Jerusalem"
+                "id": "1234",
+                "name": "Taxi"
             },
             "price": {
                 "estimate": "12.5",
