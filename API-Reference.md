@@ -10,9 +10,7 @@ Once we register with us we will provide you with an access token that follows O
 
 * [Set Network Info](Set Network Info)
 * [Get Network Info](Get Network Info)
-* [Quote Trip](Quote Trip)
 * [Get Quote](Get Quote)
-* [Update Quote](Update Quote)
 * [Dispatch Trip](Dispatch Trip)
 * [Get Trip Status](Get Trip Status)
 * [Update Trip Status](Update Trip Status)
