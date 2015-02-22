@@ -38,7 +38,7 @@ If successful, this method returns a response body with the following structure:
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
- <tr><td>resultCode</td><td>100</td><td></td></tr>
+ <tr><td>result_code</td><td>100</td><td></td></tr>
  <tr><td>count</td><td>int</td><td>Number of drivers returned</td></tr>
  <tr><td>drivers</td><td>list</td><td>Driver objects list</td></tr>
  <tr><td>drivers[n].lat</td><td>float</td><td>Latitude of driver's current location</td></tr>
@@ -94,6 +94,6 @@ If successful, this method returns a response body with the following structure:
         }
     ],
     "result": "OK",
-    "resultCode": 100
+    "result_code": 100
 }
 ```
