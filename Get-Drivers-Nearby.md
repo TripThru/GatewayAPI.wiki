@@ -47,7 +47,7 @@ If successful, this method returns a response body with the following structure:
  <tr><td>drivers[n].product</td><td>object</td><td>Product that this driver provides</td></tr>
  <tr><td>drivers[n].product.id</td><td>string</td><td>Product unique identifier</td></tr>
  <tr><td>drivers[n].product.name</td><td>string</td><td>Product display name</td></tr>
- <tr><td>drivers[n].product.image_URL</td><td>string</td><td>Product image URL</td></tr>
+ <tr><td>drivers[n].product.image_url</td><td>string</td><td>Product image URL</td></tr>
 </table>
 
 #### Response example
