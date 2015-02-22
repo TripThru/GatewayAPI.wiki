@@ -39,7 +39,7 @@ If successful, this method returns a response body with the following structure.
  <tr><td>quotes[n].network</td><td>object</td><td>Network</td></tr>
  <tr><td>quotes[n].network.id</td><td>string</td><td>Network unique identifier</td></tr>
  <tr><td>quotes[n].network.name</td><td>string</td><td>Network name</td></tr>
- <tr><td>quotes[n].network</td><td>object</td><td>Fleet</td></tr>
+ <tr><td>quotes[n].fleet</td><td>object</td><td>Fleet</td></tr>
  <tr><td>quotes[n].fleet.id</td><td>string</td><td>Fleet unique identifier</td></tr>
  <tr><td>quotes[n].fleet.name</td><td>string</td><td>Fleet name</td></tr>
  <tr><td>quotes[n].vehicleType</td><td>string</td><td>Vehicle type identifier</td></tr>
