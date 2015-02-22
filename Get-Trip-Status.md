@@ -32,28 +32,30 @@ If successful, this method returns a response body with the following structure:
  <tr><td>resultCode</td><td>200</td><td></td></tr>
  <tr><td>status</td><td>string</td><td>
 <ul>
- <li>queued</li>
- <li>complete</li>
- <li>rejected</li>
+ <li>new</li>
+ <li>accepted</li>
  <li>enroute</li>
  <li>pickedup</li>
  <li>droppedoff</li>
+ <li>completed</li>
  <li>cancelled</li>
+ <li>rejected</li>
 </ul>
- <tr><td>network</td><td>object</td><td>Current trip's network object</td></tr>
- <tr><td>network.id</td><td>string</td><td>Current trip's network identifier</td></tr>
- <tr><td>network.name</td><td>string</td><td>Current trip's network name</td></tr>
- <tr><td>fleet</td><td>object</td><td>Current trip's fleet object</td></tr>
- <tr><td>fleet.id</td><td>string</td><td>Current trip's fleet identifier</td></tr>
- <tr><td>fleet.name</td><td>string</td><td>Current trip's fleet name</td></tr>
- <tr><td>driver</td><td>object</td><td>Current trip's driver object</td></tr>
- <tr><td>driver.id</td><td>string</td><td>Current trip's driver identifier</td></tr>
- <tr><td>driver.name</td><td>string</td><td>Current trip's driver name</td></tr>
- <tr><td>driver.location</td><td>object</td><td>Current trip's driver location information</td></tr>
- <tr><td>driver.location.lat</td><td>float</td><td>Driver location latitude</td></tr>
- <tr><td>driver.location.lng</td><td>float</td><td>Driver location longitude</td></tr>
- <tr><td>eta</td><td>timestamp</td><td>ETA</td></tr>
-</tr>
+</td>
+<tr><td>eta</td><td>timestamp</td><td>ETA of driver to pickup</td>
+<tr><td>product</td><td>object</td><td>Optional.</td></tr>
+<tr><td>product.id</td><td>string</td><td>Product unique identifier</td></tr>
+<tr><td>product.name</td><td>string</td><td>Product display name</td></tr>
+<tr><td>product.image_URL</td><td>string</td><td>Optional. Product image URL</td></tr>
+<tr><td>driver</td><td>object</td><td>Driver object (if available)</td>
+<tr><td>driver.id</td><td>object</td><td>Optional.  Driver unique identifier (for driver and customer experience optimization)</td>
+<tr><td>driver.name</td><td>string</td><td>First name (recommended)</td>
+<tr><td>driver.local_id</td><td>string</td><td>Locale of driver</td>
+<tr><td>driver.native_language_id</td><td>string</td><td>Optional.  Native language of driver</td>
+<tr><td>driver.location</td><td>object</td><td>Driver current location</td>
+<tr><td>driver.location.lat</td><td>object</td><td>Driver current location's latitude</td>
+<tr><td>driver.location.lng</td><td>object</td><td>Driver current location's longitude</td>
+<tr><td>driver.location.description</td><td>object</td><td>Optional.  Textualization or description of current location</td>
 </table>
 
 #### Response example
