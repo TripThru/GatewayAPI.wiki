@@ -9,7 +9,9 @@
 
 ### POST /network/{id}
 
-Registers the network's WebHook callback URL if chosen interface is RESTful.  This is how TripThru knows about a new network's information.  Since all networks support the "Get network info" API call, it is through that method that the network details are revealed.
+This is how TripThru knows about a new network's information.  Since all networks support the "Get network info" API call, it is through that method that the network details are revealed.
+
+If the chosen interface is RESTful the network needs to provide a callback url and an access token for TripThru to authenticate, keeping this access token updated will be responsibility of the network.
 
 #### Parameters
 
@@ -25,6 +27,7 @@ Registers the network's WebHook callback URL if chosen interface is RESTful.  Th
  <tr><td>id</td><td>string</td><td>Network id</td></tr>
  <tr><td>name</td><td>string</td><td>Network name</td></tr>
  <tr><td>callbackUrl</td><td>string</td><td>WebHook callback URL (only of for RESTful)</td></tr>
+ <tr><td>callbackToken</td><td>string</td><td>WebHook access token (only of for RESTful)</td></tr>
  <tr><td>products[n]</td><td>object</td><td>Product objects</td></tr>
  <tr><td>products[n].id</td><td>string</td><td>Product unique identifier</td></tr>
  <tr><td>products[n].name</td><td>string</td><td>Product display name</td></tr>
