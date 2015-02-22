@@ -68,7 +68,7 @@ If successful, this method returns a response body with the following structure:
           },
           "radius": 100.0 }],
     }],
-    "result_code": 100,
+    "result_code": 200,
     "result": "OK"
 }
 ```
