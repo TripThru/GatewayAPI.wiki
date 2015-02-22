@@ -46,7 +46,7 @@ If the chosen interface is RESTful the network needs to provide a callback url a
 #### Request body example
 
 ```json
-{"name": "network", "callback_url": "http://api.network.com/tripthru"}
+{"name": "network", "callback_url": "http://api.grabtaxi.com/tripthru"}
 ```
 
 #### Response
