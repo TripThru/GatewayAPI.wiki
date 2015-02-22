@@ -9,7 +9,7 @@
 
 ### GET /network/{id}
 
-This method is used by TripThru to get update the required information of a network.
+This method is used by TripThru to update the required information of a network.
 
 #### Parameters  
 
