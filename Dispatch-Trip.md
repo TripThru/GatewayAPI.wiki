@@ -53,6 +53,7 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
 {
     "customer": {
         "name": "Joe"
+        "local_id": "en_US",
         "phone_number": "233-553-2343"
     },
     "pickupLocation": {
