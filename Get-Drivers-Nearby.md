@@ -43,7 +43,10 @@ If successful, this method returns a response body with the following structure:
  <tr><td>drivers</td><td>list</td><td>Driver objects list</td></tr>
  <tr><td>drivers[n].lat</td><td>float</td><td>Latitude of driver's current location</td></tr>
  <tr><td>drivers[n].lng</td><td>float</td><td>Longitude of driver's current location</td></tr>
- <tr><td>drivers[n].service_type</td><td>string</td><td>Type of service offered: Regular / Executive</td></tr>
+ <tr><td>drivers[n].product</td><td>object</td><td>Product that this driver provides</td></tr>
+ <tr><td>drivers[n].product.id</td><td>string</td><td>Product unique identifier</td></tr>
+ <tr><td>drivers[n].product.name</td><td>string</td><td>Product display name</td></tr>
+ <tr><td>drivers[n].product.image_URL</td><td>string</td><td>Product image URL</td></tr>
 </table>
 
 #### Response example
