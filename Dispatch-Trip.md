@@ -41,7 +41,7 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
  <tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude</td></tr>
  <tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude</td></tr>
  <tr><td>dropoff_location.description</td><td>string</td><td>Optional. Description of pickup location.  This could just be the textual address.</td></tr>
- <tr><td>paymentmethod_code</td><td>string</td><td>Can be "account", "cash",  or "credit-card"</td></tr>
+ <tr><td>payment_method_code</td><td>string</td><td>Can be "account", "cash",  or "credit-card"</td></tr>
  <tr><td>tip</td><td>object</td><td>Optional.  Guaranteed Tip</td></tr>
  <tr><td>tip.amount</td><td>float</td><td>Tip amount</td></tr>
  <tr><td>tip.currency_code</td><td>string</td><td>Currency code</td></tr>
@@ -69,7 +69,7 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
     "product_id": "taxi",
     "passengers": "2",
     "luggage": "3",
-    "paymentmethod_code": "account"
+    "payment_method_code": "account"
 }
 ```
 
