@@ -24,7 +24,8 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
  <tr><td>customer</td><td>string</td><td>Customer object</td></tr>
  <tr><td>customer.id</td><td>string</td><td>Optional.  Unique identifier (to be used of experience optimization</td></tr>
- <tr><td>customer.name</td><td>string</td><td>Recommended, first name only</td></tr>
+ <tr><td>customer.name</td><td>string</td><td>First name only (recommended)</td></tr>
+ <tr><td>customer.phone_num</td><td>string</td><td>Virtual (recommended)</td></tr>
  <tr><td>passengers</td><td>integer</td><td>Number of passengers</td></tr>
  <tr><td>luggage</td><td>integer</td><td>Amount of luggage</td></tr></td></tr>
  <tr><td>quote_id</td><td>string</td><td>Optional. Unique identifier of quote</td></tr>
@@ -39,8 +40,10 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
  <tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude</td></tr>
  <tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude</td></tr>
  <tr><td>dropoff_location.description</td><td>string</td><td>Description of pickup location.  This could just be the textual address.</td></tr>
-<tr><td>paymentmethod_code</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
-<tr><td>paymentmethod_code</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
+ <tr><td>paymentmethod_code</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
+ <tr><td>tip</td><td>object</td><td>Optional.  Guaranteed Tip</td></tr>
+ <tr><td>tip.amount</td><td>float</td><td>Tip amount</td></tr>
+ <tr><td>tip.currency_code</td><td>string</td><td>Currency code</td></tr>
 </table>
 
 #### Request body example
