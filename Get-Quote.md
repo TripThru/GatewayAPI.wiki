@@ -22,6 +22,22 @@ After receiving a POST /quote, you can call GET /quote to receive the current qu
 
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
+ <tr><td>quotes[n].quoteId</td><td>string</td><td>Quote unique identifier (optional)</td></tr>
+ <tr><td>quotes[n].network</td><td>object</td><td>Network</td></tr>
+ <tr><td>quotes[n].network.id</td><td>string</td><td>Network unique identifier</td></tr>
+ <tr><td>quotes[n].network.name</td><td>string</td><td>Network name</td></tr>
+ <tr><td>quotes[n].product</td><td>object</td><td>Optional.</td></tr>
+ <tr><td>quotes[n].product.id</td><td>string</td><td>Product unique identifier</td></tr>
+ <tr><td>quotes[n].product.name</td><td>string</td><td>Product name</td></tr>
+ <tr><td>quotes[n].product.image_URL</td><td>string</td><td>Product image URL</td></tr>
+ <tr><td>quotes[n].price</td><td>object</td><td>Estimate of trip fare</td></tr>
+ <tr><td>quotes[n].price.estimate</td><td>string</td><td>Estimate of trip fare.</td></tr>
+ <tr><td>quotes[n].price.low_estimate</td><td>float</td><td>Lower bound on trip fare</td></tr>
+ <tr><td>quotes[n].price.high_estimate</td><td>float</td><td>Upper bound on trip fare</td></tr>
+ <tr><td>quotes[n].price.currency_code</td><td>float</td><td>Currency code</td></tr>
+ <tr><td>quotes[n].eta</td><td>string</td><td>Estimated pickup time (UTC)</td></tr>
+ <tr><td>quotes[n].distance</td><td>float</td><td>Estimated trip distance (km)</td></tr>
+ <tr><td>quotes[n].duration</td><td>float</td><td>Estimated trip duration (seconds)</td></tr>
 </table>
 
 #### Response
