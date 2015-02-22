@@ -8,17 +8,17 @@ Once we register with us we will provide you with an access token that follows O
 
 ## Methods
 
-* [Set Network Info](Set Network Info V1)
-* [Get Network Info](Get Network Info V1)
-* [Quote trip](Quote Trip V1)
-* [Get quote](Get Quote v1)
-* [Update quote](Update Quote v1)
+* [Set Network Info](Set Network Info)
+* [Get Network Info](Get Network Info)
+* [Quote trip](Quote Trip)
+* [Get quote](Get Quote)
+* [Update quote](Update Quote)
 * [Dispatch trip](Dispatch trip)
-* [Get trip status](Get Trip Status V1)
-* [Update trip status](Update Trip Status V1)
-* [Get drivers](Get drivers V1)
-* [Create payment transaction](Create payment transaction V1)
-* [Confirm payment transaction](Confirm payment transaction V1)
+* [Get trip status](Get Trip Status)
+* [Update trip status](Update Trip Status)
+* [Get drivers](Get drivers)
+* [Create payment transaction](Create payment transaction)
+* [Confirm payment transaction](Confirm payment transaction)
 
 ## General definitions
 
