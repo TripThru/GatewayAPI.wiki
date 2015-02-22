@@ -8,7 +8,7 @@ Once we register with us we will provide you with an access token that follows O
 
 ## Methods
 
-* [Set Network Info](Set Network Info)
+* [Register Network](Register Network)
 * [Get Network Info](Get Network Info)
 * [Get Quote](Get Quote)
 * [Dispatch Trip](Dispatch Trip)
