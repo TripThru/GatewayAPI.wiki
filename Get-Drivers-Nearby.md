@@ -43,6 +43,7 @@ If successful, this method returns a response body with the following structure:
  <tr><td>drivers</td><td>list</td><td>Driver objects list</td></tr>
  <tr><td>drivers[n].lat</td><td>float</td><td>Latitude of driver's current location</td></tr>
  <tr><td>drivers[n].lng</td><td>float</td><td>Longitude of driver's current location</td></tr>
+ <tr><td>drivers[n].eta</td><td>timestamp</td><td>Estimated pickup time (UTC)</td></tr>
  <tr><td>drivers[n].product</td><td>object</td><td>Product that this driver provides</td></tr>
  <tr><td>drivers[n].product.id</td><td>string</td><td>Product unique identifier</td></tr>
  <tr><td>drivers[n].product.name</td><td>string</td><td>Product display name</td></tr>
