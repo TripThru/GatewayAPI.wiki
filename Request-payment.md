@@ -51,6 +51,6 @@ If successful, this method returns a response body with the following structure:
 ```json
 {
  "result": "OK",
- "resultCode": 100
+ "resultCode": 200
 }
 ```
