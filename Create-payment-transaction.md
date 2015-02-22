@@ -31,7 +31,9 @@ After trip reaches status complete the servicing partner must post a payment tra
 ```json
 {
     "id": "12@tripthru.com",
-    "fare": 12.05
+    "fare": "12.05",
+    "currency_code": "USD"
+
 }
 ```
 
