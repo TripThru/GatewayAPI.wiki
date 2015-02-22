@@ -39,10 +39,16 @@ If successful, this method returns a response body with the following structure.
  <tr><td>quotes[n].network</td><td>object</td><td>Network</td></tr>
  <tr><td>quotes[n].network.id</td><td>string</td><td>Network unique identifier</td></tr>
  <tr><td>quotes[n].network.name</td><td>string</td><td>Network name</td></tr>
- <tr><td>quotes[n].fleet</td><td>object</td><td>Fleet</td></tr>
- <tr><td>quotes[n].fleet.id</td><td>string</td><td>Fleet unique identifier</td></tr>
- <tr><td>quotes[n].fleet.name</td><td>string</td><td>Fleet name</td></tr>
- <tr><td>quotes[n].vehicleType</td><td>string</td><td>Vehicle type identifier</td></tr>
+ <tr><td>quotes[n].product</td><td>object</td><td>Optional. Fleet</td></tr>
+ <tr><td>quotes[n].product.id</td><td>string</td><td>Product unique identifier</td></tr>
+ <tr><td>quotes[n].product.name</td><td>string</td><td>Product name</td></tr>
+ <tr><td>quotes[n].product.image_URL</td><td>string</td><td>Product image URL</td></tr>
+ <tr><td>quotes[n].price</td><td>object</td><td>Price.  If lower</td></tr>
+ <tr><td>quotes[n].price.estimate</td><td>string</td><td>Estimate of trip fare.</td></tr>
+ <tr><td>quotes[n].price.low_estimate</td><td>string</td><td>Optional. Lower bound on trip fare</td></tr>
+ <tr><td>quotes[n].price.high_estimate</td><td>string</td><td>Optional. Upper bound on trip fare</td></tr>
+ <tr><td>quotes[n].price.currency_code</td><td>string</td><td>Currency code</td></tr>
+ <tr><td>quotes[n].eta</td><td>string</td><td>Estimated pickup time (UTC)</td></tr>
 </table>
 
 #### Response body example
@@ -56,11 +62,16 @@ If successful, this method returns a response body with the following structure.
                 "id": "gettaxi@tripthru.com",
                 "name": "GetTaxi"
             },
-            "fleet": {
-                "id": "GetTaxiJerusalem",
-                "name": "GetTaxi Jerusalem"
+            "product": {
+                "id": "TaxiJerusalem",
+                "name": "Taxi Jerusalem"
             },
-            "vehicleType": "sedan",
+            "price": {
+                "estimate": "12.5",
+                "low_estimate": "11.5",
+                "high_estimate": "13.0",
+                "currency_code": "USD"
+            },
             "eta": "2015-01-26T14:36:03.337Z"
         }
     ]
