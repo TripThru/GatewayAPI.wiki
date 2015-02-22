@@ -66,9 +66,9 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
         "lat": 25.037234,
         "lng": 121.532006
     },
-    "product_id": "taxi"
-    "passengers": "2"
-    "luggage": "3"
+    "product_id": "taxi",
+    "passengers": "2",
+    "luggage": "3",
     "paymentmethod_code": "account"
 }
 ```
