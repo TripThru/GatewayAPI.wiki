@@ -54,7 +54,10 @@ Requests a list of quotes (price, ETA, products, etc.) This method may be called
         "lng": 13.378729824
     },
     "pickupTime": "2013-08-21T14:42:46Z",
-    "paymentMethod": "account"
+    "paymentMethod": "account",
+    "product_id": "taxi",
+    "passengers": "2",
+    "luggage": "3"
 }
 ```
 
