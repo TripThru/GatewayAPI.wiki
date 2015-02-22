@@ -33,7 +33,6 @@ After receiving a POST /quote, you can call GET /quote to receive the current qu
 <tr><td>dropoffLocation.lat</td><td>double</td><td>Dropoff location latitude (optional)</td></tr>
 <tr><td>dropoffLocation.lng</td><td>double</td><td>Dropoff location longitude (optional)</td></tr>
 <tr><td>paymentmethod_id</td><td>string</td><td>Can be "account", "cash" or "credit-card"</td></tr>
-<tr><td>product_id</td><td>string</td><td>Optional.  Product ID filter</td></tr>
 </tr>
 
 </table>
