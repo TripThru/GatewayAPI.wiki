@@ -57,12 +57,12 @@ If successful, this method returns a response body with the following structure:
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
- <tr><td>resultCode</td><td>100</td><td></td></tr>
+ <tr><td>resultCode</td><td>200</td><td></td></tr>
 
 </table>
 
 #### Response example
 
 ```3json
-{"result": "OK", "resultCode": 100}
+{"result": "OK", "resultCode": 200}
 ```
