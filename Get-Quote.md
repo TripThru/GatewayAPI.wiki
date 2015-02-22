@@ -69,6 +69,7 @@ If successful, this method returns a response body with the following structure.
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
  <tr><td>result_code</td><td>100</td><td></td></tr>
+ <tr><td>quote_id</td><td>string</td><td>Quote unique identifier</td></tr>
  <tr><td>quotes</td><td>list</td><td>Quote objects list</td></tr>
  <tr><td>quotes[n]</td><td>object</td><td>Quote objects</td></tr>
  <tr><td>quotes[n].quote_id</td><td>string</td><td>Quote unique identifier</td></tr>
