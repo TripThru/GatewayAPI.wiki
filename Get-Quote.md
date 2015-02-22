@@ -32,9 +32,8 @@ After receiving a POST /quote, you can call GET /quote to receive the current qu
 <tr><td>dropoffLocation</td><td>object</td><td>Dropoff location object (optional)</td></tr>
 <tr><td>dropoffLocation.lat</td><td>double</td><td>Dropoff location latitude (optional)</td></tr>
 <tr><td>dropoffLocation.lng</td><td>double</td><td>Dropoff location longitude (optional)</td></tr>
-<tr><td>paymentMethod</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
-<tr><td>vehicleType</td><td>string</td><td>Vehicle type identifier (optional)</td></tr>
-<tr><td>maxPrice</td><td>double</td><td>Max price (optional)</td></tr>
+<tr><td>paymentmethod_id</td><td>string</td><td>Can be "account", "cash" or "credit-card"</td></tr>
+<tr><td>product_id</td><td>string</td><td>Optional.  Product ID filter</td></tr>
 </tr>
 
 </table>
