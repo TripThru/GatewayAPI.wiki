@@ -25,13 +25,13 @@ Updates the trip status information, including driver's tracking information.
  <tr><td>status</td><td>string</td><td>
 <ul>
  <li>new</li>
- <li>completed</li>
- <li>cancelled</li>
  <li>accepted</li>
- <li>rejected</li>
  <li>enroute</li>
  <li>pickedup</li>
  <li>droppedoff</li>
+ <li>completed</li>
+ <li>cancelled</li>
+ <li>rejected</li>
 </ul>
 </td>
 <tr><td>eta</td><td>timestamp</td><td>ETA of driver to pickup</td>
@@ -41,7 +41,9 @@ Updates the trip status information, including driver's tracking information.
 <tr><td>product.image_URL</td><td>string</td><td>Optional. Product image URL</td></tr>
 <tr><td>driver</td><td>object</td><td>Driver object (if available)</td>
 <tr><td>driver.id</td><td>object</td><td>Optional.  Driver unique identifier (for driver and customer experience optimization)</td>
-<tr><td>driver.name</td><td>object</td><td>First name (recommended)</td>
+<tr><td>driver.name</td><td>string</td><td>First name (recommended)</td>
+<tr><td>driver.local_id</td><td>string</td><td>Locale of driver</td>
+<tr><td>driver.native_language_id</td><td>string</td><td>Optional.  Native language of driver</td>
 <tr><td>driver.location</td><td>object</td><td>Driver current location</td>
 <tr><td>driver.location.lat</td><td>object</td><td>Driver current location's latitude</td>
 <tr><td>driver.location.lng</td><td>object</td><td>Driver current location's longitude</td>
@@ -57,6 +59,7 @@ Updates the trip status information, including driver's tracking information.
  "driver": {
         "id": "45399",
         "name": "Johnny",
+        "local_id": "en_US",
         "location": {
             "lat": 37.979,
             "lng": 23.73153
