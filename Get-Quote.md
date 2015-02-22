@@ -45,16 +45,16 @@ Requests a list of quotes (price, ETA, products, etc.) This method may be called
     "passenger": {
        "id": "51fbc4fea"
     },
-    "pickupLocation": {
+    "pickup_location": {
         "lat": 52.12588,
         "lng": 11.61150
     },
-    "dropoffLocation": {
+    "dropoff_location": {
         "lat": 52.5373399193,
         "lng": 13.378729824
     },
-    "pickupTime": "2013-08-21T14:42:46Z",
-    "paymentMethod": "account",
+    "pickup_time": "2013-08-21T14:42:46Z",
+    "paymentmethod_code": "account",
     "product_id": "taxi",
     "passengers": "2",
     "luggage": "3"
