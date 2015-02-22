@@ -59,6 +59,7 @@ If successful, this method returns a response body with the following structure:
         {
             "lat": "52.12724",
             "lng": "11.60905",
+            "eta": "2015-01-26T14:36:03.337Z",
             "product": {
                 "id": "1234",
                 "name": "Taxi"
@@ -67,6 +68,7 @@ If successful, this method returns a response body with the following structure:
         {
             "lat": "52.12588",
             "lng": "11.61150",
+            "eta": "2015-01-26T14:36:03.337Z",
             "product": {
                 "id": "1234",
                 "name": "Blackcar"
@@ -75,6 +77,7 @@ If successful, this method returns a response body with the following structure:
         {
             "lat": "52.12145",
             "lng": "11.61194",
+            "eta": "2015-01-26T14:36:03.337Z",
             "product": {
                 "id": "1234",
                 "name": "Taxi"
@@ -83,6 +86,7 @@ If successful, this method returns a response body with the following structure:
         {
             "lat": "52.12961",
             "lng": "11.60787",
+            "eta": "2015-01-26T14:36:03.337Z",
             "product": {
                 "id": "1234",
                 "name": "Taxi"
