@@ -25,6 +25,7 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
  <tr><td>customer</td><td>string</td><td>Customer object</td></tr>
  <tr><td>customer.id</td><td>string</td><td>Optional.  Unique identifier (to be used of experience optimization</td></tr>
  <tr><td>customer.name</td><td>string</td><td>First name only (recommended)</td></tr>
+ <tr><td>customer.local_id</td><td>string</td><td>Language / local of customer (Java local ID)</td></tr>
  <tr><td>customer.phone_number</td><td>string</td><td>Virtual (recommended)</td></tr>
  <tr><td>passengers</td><td>integer</td><td>Number of passengers</td></tr>
  <tr><td>luggage</td><td>integer</td><td>Amount of luggage</td></tr></td></tr>
