@@ -31,7 +31,7 @@ Requests a list of quotes (price, ETA, products, etc.) This method may be called
 <tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude (optional)</td></tr>
 <tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude (optional)</td></tr>
 <tr><td>paymentmethod_id</td><td>string</td><td>Can be "account", "cash" or "credit-card"</td></tr>
- <tr><td>product.id</td><td>string</td><td>Optional. Product unique identifier filter</td></tr>
+ <tr><td>product_id</td><td>string</td><td>Optional. Product unique identifier filter</td></tr>
 </tr>
 
 </table>
