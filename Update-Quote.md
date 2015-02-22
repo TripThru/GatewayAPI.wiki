@@ -53,13 +53,19 @@ After receiving a POST /quote, a PUT /quote must follow once the quote informati
                 "id": "gettaxi@tripthru.com",
                 "name": "GetTaxi"
             },
-            "fleet": {
-                "id": "GetTaxiJerusalem",
-                "name": "GetTaxi Jerusalem"
+            "product": {
+                "id": "1234",
+                "name": "Taxi"
             },
-            "vehicleType": "sedan",
+            "price": {
+                "estimate": "12.5",
+                "low_estimate": "11.5",
+                "high_estimate": "13.0",
+                "currency_code": "USD"
+            },
             "eta": "2015-01-26T14:36:03.337Z",
-            "fare": "5.56"
+            "duration": "875",
+            "distance": "5.5"
         }
     ]
 }
