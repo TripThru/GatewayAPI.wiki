@@ -10,15 +10,15 @@ Once we register with us we will provide you with an access token that follows O
 
 * [Set Network Info](Set Network Info)
 * [Get Network Info](Get Network Info)
-* [Quote trip](Quote Trip)
-* [Get quote](Get Quote)
-* [Update quote](Update Quote)
-* [Dispatch trip](Dispatch trip)
-* [Get trip status](Get Trip Status)
-* [Update trip status](Update Trip Status)
-* [Get drivers](Get drivers)
-* [Create payment transaction](Create payment transaction)
-* [Confirm payment transaction](Confirm payment transaction)
+* [Quote Trip](Quote Trip)
+* [Get Quote](Get Quote)
+* [Update Quote](Update Quote)
+* [Dispatch Trip](Dispatch Trip)
+* [Get Trip Status](Get Trip Status)
+* [Update Trip Status](Update Trip Status)
+* [Get Drivers Nearby](Get Drivers Nearby)
+* [Create Payment Transaction](Create Payment Transaction)
+* [Confirm Payment Transaction](Confirm Payment Transaction)
 
 ## General definitions
 
