@@ -24,22 +24,24 @@ Updates the trip status information, including driver's tracking information.
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
  <tr><td>status</td><td>string</td><td>
 <ul>
- <li>queued</li>
+ <li>new</li>
  <li>completed</li>
+ <li>cancelled</li>
+ <li>accepted</li>
  <li>rejected</li>
  <li>enroute</li>
  <li>pickedup</li>
  <li>droppedoff</li>
- <li>cancelled</li>
 </ul>
 </td>
 <tr><td>eta</td><td>timestamp</td><td>ETA of driver to pickup</td>
 <tr><td>driver</td><td>object</td><td>Driver object (if available)</td>
-<tr><td>driver.id</td><td>object</td><td>Driver unique identifier</td>
-<tr><td>driver.name</td><td>object</td><td>Driver name</td>
+<tr><td>driver.id</td><td>object</td><td>Optional.  Driver unique identifier (for driver and customer experience optimization)</td>
+<tr><td>driver.name</td><td>object</td><td>First name (recommended)</td>
 <tr><td>driver.location</td><td>object</td><td>Driver current location</td>
 <tr><td>driver.location.lat</td><td>object</td><td>Driver current location's latitude</td>
 <tr><td>driver.location.lng</td><td>object</td><td>Driver current location's longitude</td>
+<tr><td>driver.location.description</td><td>object</td><td>Optional.  Textualization or description of current location</td>
 </table>
 
 #### Request body example
@@ -49,8 +51,8 @@ Updates the trip status information, including driver's tracking information.
  "status": "enroute",
  "eta": "2015-01-26T14:07:41.363Z",
  "driver": {
-        "id": "Johnny Sanchez 229",
-        "name": "Johnny Sanchez 229",
+        "id": "45399",
+        "name": "Johnny",
         "location": {
             "lat": 37.979,
             "lng": 23.73153
