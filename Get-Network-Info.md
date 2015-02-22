@@ -31,7 +31,7 @@ If successful, this method returns a response body with the following structure:
  <tr><td>products[n]</td><td>object</td><td>Product object</td></tr>
  <tr><td>products[n].id</td><td>string</td><td>Product unique identifier</td></tr>
  <tr><td>products[n].name</td><td>string</td><td>Product display name</td></tr>
- <tr><td>products[n].imageURL</td><td>string</td><td>Product image URL</td></tr>
+ <tr><td>products[n].image_url</td><td>string</td><td>Product image URL</td></tr>
  <tr><td>products[n].accepts_prescheduled</td><td>boolean</td><td>Whether product accepts prescheduled trips</td></tr>
  <tr><td>products[n].accepts_ondemand</td><td>boolean</td><td>Whether product accepts on-demand trips</td></tr>
  <tr><td>products[n].accepts_cash_payment</td><td>boolean</td><td>Whether product accepts cash payment</td></tr>
