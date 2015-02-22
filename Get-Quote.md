@@ -22,9 +22,7 @@ After receiving a POST /quote, you can call GET /quote to receive the current qu
 
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
-<tr><td>passenger</td><td>string</td><td>passenger (optional)</td></tr>
-<tr><td>passenger.id</td><td>string</td><td>passenger identifier (optional)</td></tr>
-<tr><td>passenger.name</td><td>string</td><td>passenger name (optional)</td></tr>
+<tr><td>customer_id</td><td>string</td><td>Optional.  Customer ID for (Customer experience optimization)</td></tr>
 <tr><td>pickupTime</td><td>timestamp</td><td>GMT time of the pickup. </td></tr>
 <tr><td>pickupLocation</td><td>object</td><td>Pickup location object</td></tr>
 <tr><td>pickupLocation.lat</td><td>double</td><td>Pickup location latitude</td></tr>
@@ -33,6 +31,7 @@ After receiving a POST /quote, you can call GET /quote to receive the current qu
 <tr><td>dropoffLocation.lat</td><td>double</td><td>Dropoff location latitude (optional)</td></tr>
 <tr><td>dropoffLocation.lng</td><td>double</td><td>Dropoff location longitude (optional)</td></tr>
 <tr><td>paymentmethod_id</td><td>string</td><td>Can be "account", "cash" or "credit-card"</td></tr>
+ <tr><td>product.id</td><td>string</td><td>Optional. Product unique identifier filter</td></tr>
 </tr>
 
 </table>
@@ -53,8 +52,7 @@ After receiving a POST /quote, you can call GET /quote to receive the current qu
         "lng": 13.378729824
     },
     "pickupTime": "2013-08-21T14:42:46Z",
-    "paymentMethod": "cash",
-    "vehicleType": "51fbd9d36e77c304c0fc4fea"
+    "paymentMethod": "account"
 }
 ```
 
