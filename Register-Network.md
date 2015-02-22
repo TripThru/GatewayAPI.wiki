@@ -9,7 +9,7 @@
 
 ### POST /network/{id}
 
-Registers the partner WebHook callback URL if chosen interface is RESTful.  This is how TripThru knows about a new network's information.  Since all networks support the "Get network info" API call, it is through that method that the network details are revealed.
+Registers the network's WebHook callback URL if chosen interface is RESTful.  This is how TripThru knows about a new network's information.  Since all networks support the "Get network info" API call, it is through that method that the network details are revealed.
 
 #### Parameters
 
