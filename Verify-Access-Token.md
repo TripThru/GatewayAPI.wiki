@@ -9,7 +9,7 @@
 
 ### POST /verify
 
-Check if token and id are authorized to make a braintree payment
+Check if token is valid.
 
 #### Parameters
 
