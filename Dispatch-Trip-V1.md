@@ -25,7 +25,7 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
  <tr><td>customer</td><td>string</td><td>Customer object</td></tr>
  <tr><td>customer.id</td><td>string</td><td>Optional.  Unique identifier (to be used of experience optimization</td></tr>
  <tr><td>customer.name</td><td>string</td><td>First name only (recommended)</td></tr>
- <tr><td>customer.phone_num</td><td>string</td><td>Virtual (recommended)</td></tr>
+ <tr><td>customer.phone_number</td><td>string</td><td>Virtual (recommended)</td></tr>
  <tr><td>passengers</td><td>integer</td><td>Number of passengers</td></tr>
  <tr><td>luggage</td><td>integer</td><td>Amount of luggage</td></tr></td></tr>
  <tr><td>quote_id</td><td>string</td><td>Optional. Unique identifier of quote</td></tr>
@@ -36,11 +36,11 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
  <tr><td>pickup_location.lat</td><td>double</td><td>Pickup location latitude</td></tr>
  <tr><td>pickup_location.lng</td><td>double</td><td>Pickup location longitude</td></tr>
  <tr><td>pickup_location.description</td><td>string</td><td>Description of pickup location.  This could just be the textual address.</td></tr>
- <tr><td>dropoff_location</td><td>object</td><td>Dropoff location object</td></tr>
+ <tr><td>dropoff_location</td><td>object</td><td>Optional. Dropoff location object</td></tr>
  <tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude</td></tr>
  <tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude</td></tr>
- <tr><td>dropoff_location.description</td><td>string</td><td>Description of pickup location.  This could just be the textual address.</td></tr>
- <tr><td>paymentmethod_code</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
+ <tr><td>dropoff_location.description</td><td>string</td><td>Optional. Description of pickup location.  This could just be the textual address.</td></tr>
+ <tr><td>paymentmethod_code</td><td>string</td><td>Can be "account", "cash",  or "credit-card"</td></tr>
  <tr><td>tip</td><td>object</td><td>Optional.  Guaranteed Tip</td></tr>
  <tr><td>tip.amount</td><td>float</td><td>Tip amount</td></tr>
  <tr><td>tip.currency_code</td><td>string</td><td>Currency code</td></tr>
@@ -50,21 +50,24 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
 
 ```json
 {
-    "passenger": {
-        "id": "Martin Kim",
-        "name": "Martin Kim"
+    "customer": {
+        "name": "Joe"
+        "phone_number": "233-553-2343"
     },
     "pickupLocation": {
         "lat": 25.037749,
         "lng": 121.536265
+        "description": "will be waiting at main entrance."
     },
     "pickupTime": "2015-01-26T14:22:50.018Z",
     "dropoffLocation": {
         "lat": 25.037234,
         "lng": 121.532006
     },
-    "vehicleType": "sedan",
-    "paymentMethod": "cash"
+    "product_id": "taxi"
+    "passengers": "2"
+    "luggage": "3"
+    "paymentmethod_code": "account"
 }
 ```
 
