@@ -22,23 +22,25 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>passenger</td><td>string</td><td>Passenger (optional)</td></tr>
- <tr><td>passenger.id</td><td>string</td><td>Passenger's unique identifier</td></tr>
- <tr><td>passenger.name</td><td>string</td><td>Passenger's name</td></tr>
- <tr><td>quoteId</td><td>string</td><td>quoteId (optional)</td></tr>
- <tr><td>networkId</td><td>string</td><td>networkId to dispatch to a specific network (optional)</td></tr>
- <tr><td>fleetId</td><td>string</td><td>fleetId to dispatch to a specific fleet (optional)</td></tr>
- <tr><td>driverId</td><td>string</td><td>driverId to dispatch to a specific driver (optional)</td></tr>
- <tr><td>pickupTime</td><td>timestamp</td><td>Pickup time</td></tr>
-<tr><td>pickupLocation</td><td>object</td><td>Pickup location object</td></tr>
-<tr><td>pickupLocation.lat</td><td>double</td><td>Pickup location latitude</td></tr>
-<tr><td>pickupLocation.lng</td><td>double</td><td>Pickup location longitude</td></tr>
-<tr><td>dropoffLocation</td><td>object</td><td>Dropoff location object</td></tr>
-<tr><td>dropoffLocation.lat</td><td>double</td><td>Dropoff location latitude</td></tr>
-<tr><td>dropoffLocation.lng</td><td>double</td><td>Dropoff location longitude</td></tr>
-<tr><td>paymentMethod</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
-<tr><td>vehicleType</td><td>string</td><td>Vehicle type identifier</td></tr>
- <tr><td>luggage</td><td>integer</td><td>Amount of luggage going to be in the car</td></tr></td></tr>
+ <tr><td>customer</td><td>string</td><td>Customer object</td></tr>
+ <tr><td>customer.id</td><td>string</td><td>Optional.  Unique identifier (to be used of experience optimization</td></tr>
+ <tr><td>customer.name</td><td>string</td><td>Recommended, first name only</td></tr>
+ <tr><td>passengers</td><td>integer</td><td>Number of passengers</td></tr>
+ <tr><td>luggage</td><td>integer</td><td>Amount of luggage</td></tr></td></tr>
+ <tr><td>quote_id</td><td>string</td><td>Optional. Unique identifier of quote</td></tr>
+ <tr><td>network_id</td><td>string</td><td>Optional. Unique identifier of servicing network.</td></tr>
+ <tr><td>product_id</td><td>string</td><td>Optional. Unique identifier of product.</td></tr>
+ <tr><td>pickup_time</td><td>timestamp</td>timestamp<td>Pickup time (UTC)</td></tr>
+ <tr><td>pickup_location</td><td>object</td><td>Pickup location object</td></tr>
+ <tr><td>pickup_location.lat</td><td>double</td><td>Pickup location latitude</td></tr>
+ <tr><td>pickup_location.lng</td><td>double</td><td>Pickup location longitude</td></tr>
+ <tr><td>pickup_location.description</td><td>string</td><td>Description of pickup location.  This could just be the textual address.</td></tr>
+ <tr><td>dropoff_location</td><td>object</td><td>Dropoff location object</td></tr>
+ <tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude</td></tr>
+ <tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude</td></tr>
+ <tr><td>dropoff_location.description</td><td>string</td><td>Description of pickup location.  This could just be the textual address.</td></tr>
+<tr><td>paymentmethod_code</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
+<tr><td>paymentmethod_code</td><td>string</td><td>Can be "cash", "account" or "credit-card"</td></tr>
 </table>
 
 #### Request body example
