@@ -23,7 +23,7 @@ After trip reaches status complete the servicing partner must post a payment tra
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
  <tr><td>fare</td><td>float</td><td>Payment amount to be confirmed by passenger</td></tr>
- <tr><td>currency</td><td>string</td><td>Currency code</td></tr>
+ <tr><td>currency_code</td><td>string</td><td>Currency code</td></tr>
 </table>
 
 #### Request body example
@@ -44,13 +44,13 @@ If successful, this method returns a response body with the following structure:
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
  <tr><td>result</td><td>"OK"</td><td></td></tr>
- <tr><td>resultCode</td><td>200</td><td></td></tr>
+ <tr><td>result_code</td><td>200</td><td></td></tr>
 </table>
 #### Response example
 
 ```json
 {
  "result": "OK",
- "resultCode": 200
+ "result_code": 200
 }
 ```
