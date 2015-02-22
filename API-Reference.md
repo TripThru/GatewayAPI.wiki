@@ -15,8 +15,8 @@ Once we register with us we will provide you with an access token that follows O
 * [Get Trip Status](Get Trip Status)
 * [Update Trip Status](Update Trip Status)
 * [Get Drivers Nearby](Get Drivers Nearby)
-* [Create Payment Transaction](Create Payment Transaction)
-* [Confirm Payment Transaction](Confirm Payment Transaction)
+* [Request Payment](Request Payment)
+* [Accept Payment](Accept Payment)
 
 ## General definitions
 
