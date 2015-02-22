@@ -47,7 +47,7 @@ If successful, this method returns a response body with the following structure:
 <tr><td>product</td><td>object</td><td>Optional.</td></tr>
 <tr><td>product.id</td><td>string</td><td>Product unique identifier</td></tr>
 <tr><td>product.name</td><td>string</td><td>Product display name</td></tr>
-<tr><td>product.image_URL</td><td>string</td><td>Optional. Product image URL</td></tr>
+<tr><td>product.image_url</td><td>string</td><td>Optional. Product image URL</td></tr>
 <tr><td>driver</td><td>object</td><td>Driver object (if available)</td>
 <tr><td>driver.id</td><td>object</td><td>Optional.  Driver unique identifier (for driver and customer experience optimization)</td>
 <tr><td>driver.name</td><td>string</td><td>First name (recommended)</td>
