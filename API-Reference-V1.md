@@ -13,7 +13,7 @@ Once we register with us we will provide you with an access token that follows O
 * [Quote trip](Quote Trip V1)
 * [Get quote](Get Quote v1)
 * [Update quote](Update Quote v1)
-* [Dispatch trip](Dispatch trip V1)
+* [Dispatch trip](Dispatch trip)
 * [Get trip status](Get Trip Status V1)
 * [Update trip status](Update Trip Status V1)
 * [Get drivers](Get drivers V1)
