@@ -71,7 +71,7 @@ If successful, this method returns a response body with the following structure.
  <tr><td>result_code</td><td>100</td><td></td></tr>
  <tr><td>quotes</td><td>list</td><td>Quote objects list</td></tr>
  <tr><td>quotes[n]</td><td>object</td><td>Quote objects</td></tr>
- <tr><td>quotes[n].quoteId</td><td>string</td><td>Quote unique identifier (optional)</td></tr>
+ <tr><td>quotes[n].quoteId</td><td>string</td><td>Quote unique identifier</td></tr>
  <tr><td>quotes[n].network</td><td>object</td><td>Network</td></tr>
  <tr><td>quotes[n].network.id</td><td>string</td><td>Network unique identifier</td></tr>
  <tr><td>quotes[n].network.name</td><td>string</td><td>Network name</td></tr>
