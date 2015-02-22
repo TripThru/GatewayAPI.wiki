@@ -52,13 +52,13 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
 ```json
 {
     "customer": {
-        "name": "Joe"
+        "name": "Joe",
         "local_id": "en_US",
         "phone_number": "233-553-2343"
     },
     "pickup_location": {
         "lat": 25.037749,
-        "lng": 121.536265
+        "lng": 121.536265,
         "description": "will be waiting at main entrance."
     },
     "pickup_time": "2015-01-26T14:22:50.018Z",
