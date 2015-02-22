@@ -23,13 +23,13 @@ Requests a list of quotes (price, ETA, products, etc.) This method may be called
 <table>
  <tr><th>Property name</th><th>Value</th><th>Description</th></tr>
 <tr><td>customer_id</td><td>string</td><td>Optional.  Customer ID for (Customer experience optimization)</td></tr>
-<tr><td>pickupTime</td><td>timestamp</td><td>GMT time of the pickup. </td></tr>
-<tr><td>pickupLocation</td><td>object</td><td>Pickup location object</td></tr>
-<tr><td>pickupLocation.lat</td><td>double</td><td>Pickup location latitude</td></tr>
-<tr><td>pickupLocation.lng</td><td>double</td><td>Pickup location longitude</td></tr>
-<tr><td>dropoffLocation</td><td>object</td><td>Dropoff location object (optional)</td></tr>
-<tr><td>dropoffLocation.lat</td><td>double</td><td>Dropoff location latitude (optional)</td></tr>
-<tr><td>dropoffLocation.lng</td><td>double</td><td>Dropoff location longitude (optional)</td></tr>
+<tr><td>pickup_time</td><td>timestamp</td><td>GMT time of the pickup. </td></tr>
+<tr><td>pickup_location</td><td>object</td><td>Pickup location object</td></tr>
+<tr><td>pickup_location.lat</td><td>double</td><td>Pickup location latitude</td></tr>
+<tr><td>pickup_location.lng</td><td>double</td><td>Pickup location longitude</td></tr>
+<tr><td>dropoff_location</td><td>object</td><td>Dropoff location object (optional)</td></tr>
+<tr><td>dropoff_location.lat</td><td>double</td><td>Dropoff location latitude (optional)</td></tr>
+<tr><td>dropoff_location.lng</td><td>double</td><td>Dropoff location longitude (optional)</td></tr>
 <tr><td>paymentmethod_id</td><td>string</td><td>Can be "account", "cash" or "credit-card"</td></tr>
  <tr><td>product.id</td><td>string</td><td>Optional. Product unique identifier filter</td></tr>
 </tr>
