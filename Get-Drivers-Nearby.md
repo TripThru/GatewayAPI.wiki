@@ -27,10 +27,7 @@ Returns list of nearby drivers of networks you are partnered with.
  <tr><td>location.lat</td><td>float</td><td>Search location's latitude</td></tr>
  <tr><td>location.lng</td><td>float</td><td>Search location's longitude</td></tr>
  <tr><td>radius</td><td>float</td><td>Optional. Search radius in km. Default value is 0.1<default_value>
- <tr><td>product</td><td>object</td><td>Optional.</td></tr>
- <tr><td>product.id</td><td>string</td><td>Product unique identifier</td></tr>
- <tr><td>product.name</td><td>string</td><td>Product display name</td></tr>
- <tr><td>product.image_URL</td><td>string</td><td>Product image URL</td></tr>
+ <tr><td>product_id</td><td>string</td><td>This filters drivers on product unique identifier</td></tr>
 </tr>
 </table>
 
