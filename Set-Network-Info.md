@@ -30,7 +30,7 @@ If the chosen interface is RESTful the network needs to provide a callback url a
  <tr><td>products[n]</td><td>object</td><td>Product objects</td></tr>
  <tr><td>products[n].id</td><td>string</td><td>Product unique identifier</td></tr>
  <tr><td>products[n].name</td><td>string</td><td>Product display name</td></tr>
- <tr><td>products[n].image_URL</td><td>string</td><td>URL of image</td></tr>
+ <tr><td>products[n].image_url</td><td>string</td><td>URL of image</td></tr>
  <tr><td>products[n].accepts_prescheduled</td><td>boolean</td><td>Whether product accepts prescheduled trips</td></tr>
  <tr><td>products[n].accepts_ondemand</td><td>boolean</td><td>Whether product accepts on-demand trips</td></tr>
  <tr><td>products[n].accepts_cash_payment</td><td>boolean</td><td>Whether product accepts cash payment</td></tr>
