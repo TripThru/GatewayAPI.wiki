@@ -116,6 +116,6 @@ If successful, this method returns a response body with the following structure.
         }
     ],
     "result": "OK",
-    "result_code": 100
+    "result_code": 200
 }
 ```
