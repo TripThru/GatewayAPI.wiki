@@ -56,13 +56,13 @@ Dispatches a trip to a fleet.  This method can be used in conjunction with "Get 
         "local_id": "en_US",
         "phone_number": "233-553-2343"
     },
-    "pickupLocation": {
+    "pickup_location": {
         "lat": 25.037749,
         "lng": 121.536265
         "description": "will be waiting at main entrance."
     },
-    "pickupTime": "2015-01-26T14:22:50.018Z",
-    "dropoffLocation": {
+    "pickup_time": "2015-01-26T14:22:50.018Z",
+    "dropoff_location": {
         "lat": 25.037234,
         "lng": 121.532006
     },
