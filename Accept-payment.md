@@ -30,7 +30,6 @@ Confirmation of payment transaction, including optional tip decided by the passe
 
 ```json
 {
-    "id": "12@tripthru.com",
     "confirmation": true,
     "tip": 1.00
 }
