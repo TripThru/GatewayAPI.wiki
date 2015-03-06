@@ -24,7 +24,6 @@ If the chosen interface is RESTful the network needs to provide a callback url a
 
 <table>
  <tr><th>Parameter name</th><th>Value</th><th>Description</th></tr>
- <tr><td>id</td><td>string</td><td>Network id</td></tr>
  <tr><td>name</td><td>string</td><td>Network name</td></tr>
  <tr><td>callback_url</td><td>string</td><td>WebHook callback URL (only of for RESTful)</td></tr>
  <tr><td>products[n]</td><td>object</td><td>Product objects</td></tr>
