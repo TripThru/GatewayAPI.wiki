@@ -101,7 +101,7 @@ If successful, this method returns a response body with the following structure.
                 "id": "1234",
                 "name": "Taxi"
             },
-            "price": {
+            "fare": {
                 "estimate": "12.5",
                 "low_estimate": "11.5",
                 "high_estimate": "13.0",
