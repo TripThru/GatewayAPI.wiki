@@ -42,9 +42,6 @@ Requests a list of quotes (price, ETA, products, etc.) This method may be called
 
 ```json
 {
-    "passenger": {
-       "id": "51fbc4fea"
-    },
     "pickup_location": {
         "lat": 52.12588,
         "lng": 11.61150
