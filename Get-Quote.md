@@ -9,7 +9,7 @@
 
 ### GET /quote
 
-Requests a list of quotes (price, ETA, products, etc.) This method may be called before dispatching. It determines availability, price, and many other things. 
+Requests a list of quotes (fare, ETA, products, etc.) This method may be called before dispatching. It determines availability, price, and many other things. 
 
 #### Parameters
 
